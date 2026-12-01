@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportTime": "2026-11-27T12:42:37.741Z",
+  "exportTime": "2026-12-01T03:14:24.942Z",
   "categories": [
     {
       "id": "cat-ielts-research",
@@ -64,6 +64,136 @@
     }
   ],
   "tasks": [
+    {
+      "id": "task-ielts-study-20261130",
+      "categoryId": "cat-ielts-research",
+      "title": "任务一: 英语核心词汇与综合研学 (80分钟)",
+      "completed": true,
+      "targetMinutes": 80,
+      "actualMinutes": 80,
+      "estimatedPomodoros": 3,
+      "completedPomodoros": 3,
+      "notes": "17:00-18:20 傍晚高专注80分钟：高效推进英语词汇背写与综合阅读听力训练，巩固日常英语产出。",
+      "createdAt": "2026-11-30T17:00:00.000+08:00",
+      "completedAt": "2026-11-30T18:20:00.000+08:00"
+    },
+    {
+      "id": "task-pol-ch14-study-20261130",
+      "categoryId": "cat-politics-innovation",
+      "title": "任务二: 习概第十四章研学与配套练习题 (60分钟)",
+      "completed": true,
+      "targetMinutes": 45,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "16:00-17:00 下午专注60分钟（达成任务二日标 133%）：系统学习《习概》第十四章核心理论，并完成配套章节练习题实战巩固。",
+      "createdAt": "2026-11-30T16:00:00.000+08:00",
+      "completedAt": "2026-11-30T17:00:00.000+08:00"
+    },
+    {
+      "id": "task-research-ppt-20261130",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研学习、PPT继续完善与综合学习任务 (120分钟)",
+      "completed": true,
+      "targetMinutes": 120,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "14:00-16:00 下午连续专注2小时（120分钟）：深化科研文献研读，持续打磨完善学术PPT内容结构并完成衔接学习任务。",
+      "createdAt": "2026-11-30T14:00:00.000+08:00",
+      "completedAt": "2026-11-30T16:00:00.000+08:00"
+    },
+    {
+      "id": "task-pol-ch9-13-review-20261129",
+      "categoryId": "cat-politics-innovation",
+      "title": "任务二: 习概第九至十三章系统复习 (60分钟)",
+      "completed": true,
+      "targetMinutes": 45,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "21:30-22:30 晚间专注60分钟（达成任务二日标 133%）：系统串联复习《习概》第九章至第十三章核心理论考点与逻辑主线。",
+      "createdAt": "2026-11-29T21:30:00.000+08:00",
+      "completedAt": "2026-11-29T22:30:00.000+08:00"
+    },
+    {
+      "id": "task-ielts-study-20261129",
+      "categoryId": "cat-ielts-research",
+      "title": "任务一: 英语核心词汇与综合读写学习 (90分钟)",
+      "completed": true,
+      "targetMinutes": 90,
+      "actualMinutes": 90,
+      "estimatedPomodoros": 3,
+      "completedPomodoros": 3,
+      "notes": "20:00-21:30 晚间连续专注90分钟（达成任务一日标 100%）：扎实推进英语核心词汇背写与综合读写训练。",
+      "createdAt": "2026-11-29T20:00:00.000+08:00",
+      "completedAt": "2026-11-29T21:30:00.000+08:00"
+    },
+    {
+      "id": "task-research-ppt-20261129",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研学习与学术PPT制作 (180分钟)",
+      "completed": true,
+      "targetMinutes": 180,
+      "actualMinutes": 180,
+      "estimatedPomodoros": 6,
+      "completedPomodoros": 6,
+      "notes": "17:00-20:00 周日傍晚至晚间连续深度专注3小时（180分钟）：开展科研核心内容研读、逻辑框架提炼与学术汇报PPT精心制作与排版。",
+      "createdAt": "2026-11-29T17:00:00.000+08:00",
+      "completedAt": "2026-11-29T20:00:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261130-back",
+      "categoryId": "cat-fitness-workout",
+      "title": "纯背部拉类补课: 高位下拉+引体向上+20kg划船+平板支撑 (50分钟)",
+      "completed": true,
+      "targetMinutes": 50,
+      "actualMinutes": 50,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "10:00进场补齐周五欠下的背部拉类容量，同时让下肢彻底休假：高位下拉(54×8×2, 61×8×2, 1840kg) + 引体向上5×3 + 单臂俯身划船(左右各5组×20kg×8, 1600kg) + 平板支撑2×60s。",
+      "createdAt": "2026-11-30T10:00:00.000+08:00",
+      "completedAt": "2026-11-30T10:50:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261129-1v1",
+      "categoryId": "cat-fitness-workout",
+      "title": "篮球单挑百分大战 (中等强度 85分钟实战)",
+      "completed": true,
+      "targetMinutes": 85,
+      "actualMinutes": 85,
+      "estimatedPomodoros": 3,
+      "completedPomodoros": 3,
+      "notes": "11:00-12:30 与队友进行中等强度篮球单挑百分（中途仅休约5分钟，净对抗约85分钟）；赛后湘菜馆补餐(+2鱼油+5g肌酸)、500g小番茄与晚间纯瘦白吉馍。",
+      "createdAt": "2026-11-29T11:00:00.000+08:00",
+      "completedAt": "2026-11-29T12:30:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261128-shooting",
+      "categoryId": "cat-fitness-workout",
+      "title": "下肢大重量后低强度投篮训练 (40分钟)",
+      "completed": true,
+      "targetMinutes": 40,
+      "actualMinutes": 40,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "13:00-13:40 蹲完150kg深蹲后紧接40分钟低强度投篮校准。",
+      "createdAt": "2026-11-28T13:00:00.000+08:00",
+      "completedAt": "2026-11-28T13:40:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261128-lower",
+      "categoryId": "cat-fitness-workout",
+      "title": "健身房下肢巅峰: 150kg深蹲+PAP跳+保加利亚蹲+内收肌+核心 (135分钟)",
+      "completed": true,
+      "targetMinutes": 135,
+      "actualMinutes": 135,
+      "estimatedPomodoros": 5,
+      "completedPomodoros": 5,
+      "notes": "10:30起：靠墙静蹲5×30s + 深蹲(60/80/100×5, 120×4, 130×3, 140×1, 150×1, 120×4, 总2840kg) + 组间20kg杠铃跳3×10+徒手跳3×10(60次) + 保加利亚蹲5×30kg×6/侧 + 内收肌夹腿(3×54×8+2×61×6) + 平板支撑6×60s + 死虫式6×20。",
+      "createdAt": "2026-11-28T10:30:00.000+08:00",
+      "completedAt": "2026-11-28T12:45:00.000+08:00"
+    },
     {
       "id": "task-ielts-study-20261127",
       "categoryId": "cat-ielts-research",
@@ -1023,6 +1153,156 @@
     }
   ],
   "timeLogs": [
+    {
+      "id": "log-20261130-ielts-study",
+      "taskId": "task-ielts-study-20261130",
+      "taskTitle": "任务一: 英语核心词汇与综合研学 (80分钟)",
+      "categoryId": "cat-ielts-research",
+      "categoryName": "任务一: 雅思基础突破 (200词背写 + 40句读写)",
+      "categoryColor": "#8b5cf6",
+      "categoryIcon": "GraduationCap",
+      "startTime": "2026-11-30T17:00:00.000+08:00",
+      "endTime": "2026-11-30T18:20:00.000+08:00",
+      "durationMinutes": 80,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "傍晚英语学习（80分钟）"
+    },
+    {
+      "id": "log-20261130-pol-ch14-study",
+      "taskId": "task-pol-ch14-study-20261130",
+      "taskTitle": "任务二: 习概第十四章研学与配套练习题 (60分钟)",
+      "categoryId": "cat-politics-innovation",
+      "categoryName": "任务二: 习概与双创导论",
+      "categoryColor": "#f59e0b",
+      "categoryIcon": "BookOpen",
+      "startTime": "2026-11-30T16:00:00.000+08:00",
+      "endTime": "2026-11-30T17:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "习概第14章学习与配套练习题完成（60分钟，达成任务二日标 133%）"
+    },
+    {
+      "id": "log-20261130-research-ppt",
+      "taskId": "task-research-ppt-20261130",
+      "taskTitle": "任务四: 科研学习、PPT继续完善与综合学习任务 (120分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-11-30T14:00:00.000+08:00",
+      "endTime": "2026-11-30T16:00:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "科研学习、PPT继续完善及延伸学习任务（2小时连续专注）"
+    },
+    {
+      "id": "log-20261130-gym-back",
+      "taskId": "task-fit-20261130-back",
+      "taskTitle": "纯背部拉类补课: 高位下拉+引体+20kg划船 (50分钟)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-11-30T10:00:00.000+08:00",
+      "endTime": "2026-11-30T10:50:00.000+08:00",
+      "durationMinutes": 50,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "10:00-10:50 高位下拉(54/61kg×8共4组) + 引体向上5×3 + 20kg俯身哑铃划船(左右各5×8) + 平板支撑2×60s。"
+    },
+    {
+      "id": "log-20261129-pol-ch9-13-review",
+      "taskId": "task-pol-ch9-13-review-20261129",
+      "taskTitle": "任务二: 习概第九至十三章系统复习 (60分钟)",
+      "categoryId": "cat-politics-innovation",
+      "categoryName": "任务二: 习概与双创导论",
+      "categoryColor": "#f59e0b",
+      "categoryIcon": "BookOpen",
+      "startTime": "2026-11-29T21:30:00.000+08:00",
+      "endTime": "2026-11-29T22:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "习概第9-13章系统串联复习（60分钟，达成任务二日标 133%）"
+    },
+    {
+      "id": "log-20261129-ielts-study",
+      "taskId": "task-ielts-study-20261129",
+      "taskTitle": "任务一: 英语核心词汇与综合读写学习 (90分钟)",
+      "categoryId": "cat-ielts-research",
+      "categoryName": "任务一: 雅思基础突破 (200词背写 + 40句读写)",
+      "categoryColor": "#8b5cf6",
+      "categoryIcon": "GraduationCap",
+      "startTime": "2026-11-29T20:00:00.000+08:00",
+      "endTime": "2026-11-29T21:30:00.000+08:00",
+      "durationMinutes": 90,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "晚间英语学习（90分钟，达成任务一日标 100%）"
+    },
+    {
+      "id": "log-20261129-research-ppt",
+      "taskId": "task-research-ppt-20261129",
+      "taskTitle": "任务四: 科研学习与学术PPT制作 (180分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-11-29T17:00:00.000+08:00",
+      "endTime": "2026-11-29T20:00:00.000+08:00",
+      "durationMinutes": 180,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "科研学习与学术PPT制作（3小时深度专注）"
+    },
+    {
+      "id": "log-20261129-basketball-1v1",
+      "taskId": "task-fit-20261129-1v1",
+      "taskTitle": "篮球单挑百分大战 (85分钟实战)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-11-29T11:00:00.000+08:00",
+      "endTime": "2026-11-29T12:30:00.000+08:00",
+      "durationMinutes": 85,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "11:00-12:30 中等强度篮球单挑百分（中途仅休息约5分钟，估算消耗~750-900kcal）。"
+    },
+    {
+      "id": "log-20261128-shooting",
+      "taskId": "task-fit-20261128-shooting",
+      "taskTitle": "下肢大重量后低强度投篮训练 (40分钟)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-11-28T13:00:00.000+08:00",
+      "endTime": "2026-11-28T13:40:00.000+08:00",
+      "durationMinutes": 40,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "13:00-13:40 150kg深蹲后紧接40分钟低强度投篮。"
+    },
+    {
+      "id": "log-20261128-gym-lower",
+      "taskId": "task-fit-20261128-lower",
+      "taskTitle": "健身房下肢巅峰: 150kg深蹲+保加利亚蹲+内收肌+核心 (135分钟)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-11-28T10:30:00.000+08:00",
+      "endTime": "2026-11-28T12:45:00.000+08:00",
+      "durationMinutes": 135,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "10:30-12:45 靠墙静蹲5×30s + 深蹲冲顶150kg×1(120×4×2, 130×3全面进阶) + 60次PAP跳 + 保加利亚蹲5×30kg×6/侧 + 内收肌夹腿5组 + 平板支撑6×60s + 死虫式6×20。"
+    },
     {
       "id": "log-20261127-ielts-study",
       "taskId": "task-ielts-study-20261127",
@@ -2730,6 +3010,43 @@
         "上肢力量双突破: 卧推完成2组90kg×1 + 70→50kg递减，杠铃实力推飙升至40kg×8×3组 (115m)",
         "饮食结构大升级: 晚餐采用双份嫩牛肉+西兰花白菜+煎蛋，全天~207g蛋白(2.18g/kg)且脂肪仅79g"
       ]
+    },
+    "2026-11-28": {
+      "date": "2026-11-28",
+      "score": 5,
+      "mood": "🦵🔥 150kg深蹲追平巅峰 · 护腰选配满分",
+      "summary": "周六下肢巅峰日：靠墙静蹲5×30s，深蹲120×4×2、130×3全面进阶并成功顶起150kg×1(2,840kg)，果断舍弃高危深蹲六阶递减；保加利亚蹲升至5×30kg×6/侧，新增内收肌夹腿5组+平板支撑6×60s+死虫式6×20(135m)，13:00紧接40m投篮。饮食练前4蛋白1蛋黄1香蕉，14:00韩式烤肉+水果盘(+2鱼油+5g肌酸)，晚2串油边+牛肉饼生菜番茄。全天~181g蛋白(1.91g/kg)、~2,320kcal，稳斩~900kcal减脂缺口！",
+      "achievements": [
+        "最大力量追平: 深蹲成功顶起150kg×1，120×4与130×3次数全面进阶",
+        "护腰防伤升级: 舍弃深蹲极限递减，新增内收肌夹腿5组与6组平板+死虫式",
+        "周末高蛋白闭环: 畅吃烤肉却控住碳水，全天~181g蛋白(1.91g/kg)并保住~900kcal缺口"
+      ]
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "score": 5,
+      "mood": "🏀📚 文武拉满 415m · 百分单挑+科研PPT3h+英语+习概9-13章",
+      "summary": "周日文武超强输出，全天累计高效产出达 415 分钟（6小时55分钟）！上午11:00-12:30与队友打完85分钟中等强度篮球单挑百分（消耗~750-900kcal），饮食全天核准总热量~2,685kcal、蛋白~161g(1.69g/kg)、脂肪~127g，仍稳守~365-565kcal净减脂缺口；傍晚至晚间开启5.5小时连续学术马拉松：17:00-20:00沉浸专注3小时攻克科研学习与学术PPT制作(180m)，20:00-21:30圆满达成90分钟英语学习(达成率100%)，21:30-22:30高质完成习概第9-13章系统串联复习(60m，达成率133%)！",
+      "achievements": [
+        "任务四 (科研学习与PPT制作): 17:00-20:00 深度专注3小时完成科研研读与学术PPT制作 (180m)",
+        "任务一 (英语综合突破): 20:00-21:30 晚间高专注英语学习90分钟，日标达成率 100%",
+        "任务二 (习概五章大串联复习): 21:30-22:30 系统复习第9-13章核心考点与理论脉络 (60m，达成率 133%)",
+        "篮球体能大战: 11:00-12:30 连续完成85分钟篮球单挑百分大战",
+        "微营养素升级: 整盒小番茄补足钾元素与维生素C，协同猪蹄胶原修复肌腱"
+      ]
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "score": 5,
+      "mood": "🔥🥦 知行合一 310m · 背部补课+低脂排油+科研PPT+习概14章+英语",
+      "summary": "周一文武知行合一、全天高效总输出达 310 分钟（5小时10分钟）！上午10:00完美执行50分钟纯背部拉类补课（高位下拉+引体5×3+20kg划船左右各5×8+平板2×60s），下肢零冲击休整；饮食严控脂肪仅~56.5g、蛋白~144g(1.52g/kg)、总热量~1,735kcal，斩获~865-965kcal高质量减脂缺口；下午自习无缝接力260分钟（4小时20分钟）：14:00-16:00继续推进科研学习、完善PPT并完成配套学习任务(120m)，16:00-17:00攻克《习概》第14章新学与练习题(60m，达成率133%)，17:00-18:20扎实完成80分钟英语学习！",
+      "achievements": [
+        "任务四 (科研与PPT继续完善): 14:00-16:00 科研学习、学术PPT继续打磨及学习任务推进 (120m)",
+        "任务二 (习概第14章新学与练习): 16:00-17:00 完成习概第14章核心学习与配套习题巩固 (60m，达成率 133%)",
+        "任务一 (英语稳健推进): 17:00-18:20 傍晚专注80分钟英语词汇与读写训练",
+        "精准背部补课: 10:00-10:50 完成高位下拉+引体+20kg单臂划船(5×8)+平板支撑 (50m)",
+        "低脂排油满分: 脂肪由周末130g大幅回落至~56.5g，13:07无糖美式+小番茄排钠，稳守高净缺口"
+      ]
     }
   },
   "settings": {
@@ -4183,12 +4500,12 @@
       },
       "nutrition": {
         "periWorkoutSupplements": "早：4蛋白1蛋黄+纯瘦白吉馍 | 11:00：1根香蕉 | 午(图一)：半只白切鸡+生菜+大满碗米饭 + 2鱼油 + 5g肌酸 | 晚(图二)：双份嫩牛肉+西兰花白菜+1煎蛋+少量米饭",
-        "proteinGPerKg": 2.18,
+        "proteinGPerKg": 1.94,
         "carbEnergyFeel": "optimal",
         "urineColorLevel": 2,
         "waterIntakeMl": 2800,
         "supplementsDetail": "2粒高品质鱼油 + 5g一水肌酸（午间练后随半只白切鸡与米饭摄入）",
-        "mealsDetail": "早+11:00练前：4蛋白1蛋黄+纯瘦白吉馍+1根香蕉（~42g蛋白, ~72g碳水, ~14g脂肪, ~585kcal）；午(图一半只白切鸡+大满碗米饭+2鱼油+5g肌酸)：半只白切鸡(~78g蛋白,~36g脂肪)+生菜+大满碗米饭(~110g碳水)（~89g蛋白, ~115g碳水, ~38g脂肪, ~1,140kcal）；晚(图二牛肉餐升级!)：双份嫩牛肉(~62g蛋白)+西兰花+白菜+1颗煎蛋(~6.5g蛋白)+少量米饭(~38g碳水)（~75.5g蛋白, ~47g碳水, ~27g脂肪, ~755kcal）。全天汇总：~207g蛋白(2.18g/kg)、~234g碳水、~79g脂肪、总热量~2,480kcal，对比115m重装上肢日TDEE(~2,850-3,000kcal)形成~370-520kcal稳健增肌减脂窗口！"
+        "mealsDetail": "早+11:00练前：4蛋白1蛋黄+纯瘦白吉馍+1根香蕉（~42g蛋白, ~72g碳水, ~14g脂肪, ~585kcal）；午(图一半只白切鸡+大满碗米饭+2鱼油+5g肌酸)：半只白切鸡(~78g蛋白,~36g脂肪)+生菜+大满碗米饭(~110g碳水)（~89g蛋白, ~115g碳水, ~38g脂肪, ~1,140kcal）；晚(图二牛肉餐升级!)：双份外卖嫩牛肉(~200g湿重,~40g蛋白)+西兰花+白菜+1颗煎蛋(~6.5g蛋白)+少量米饭(~36g碳水)（校准后~53g蛋白, ~44g碳水, ~23g脂肪, ~610kcal）。全天汇总：~184g蛋白(1.94g/kg)、~231g碳水、~75g脂肪、总热量~2,335kcal，对比115m重装上肢日TDEE(~2,850-3,000kcal)形成~370-520kcal稳健增肌减脂窗口！"
       },
       "recovery": {
         "bedTime": "23:30",
@@ -4211,7 +4528,190 @@
         "nextDayPrescription": "1. 【明日安排（周六11-28）】：今天做了山羊挺身/反向挺身共17组，明天若练下肢深蹲注意控制下背疲劳度（可把高位下拉/划船补在明后天）。\n2. 【持续表扬】：11:00练前1根香蕉+晚餐西兰花牛肉模板完美！"
       },
       "createdAt": "2026-11-27T12:41:32.298Z",
-      "updatedAt": "2026-11-27T12:41:32.298Z"
+      "updatedAt": "2026-11-30T09:12:40.484Z"
+    },
+    "2026-11-28": {
+      "id": "ath-2026-11-28",
+      "date": "2026-11-28",
+      "basketball": {
+        "modules": [
+          "投篮专项"
+        ],
+        "durationMinutes": 40,
+        "rpe": 8,
+        "highIntensityJumps": 60,
+        "decelerations": "深蹲组间20kg杠铃跳3×10 + 徒手跳3×10(60次PAP跳)，13:00补40分钟疲劳腿投篮",
+        "contactIntensity": "low",
+        "notes": "150kg深蹲冲顶成功后紧接投篮校准，2号位下肢力量底座稳固"
+      },
+      "strength": {
+        "phase": "最大力量",
+        "primaryLifts": "靠墙静蹲5×30s + 深蹲(60/80/100×5, 120×4, 130×3, 140×1, 150×1, 120×4, 总2840kg) + 保加利亚蹲(左右各5组×30kg×6, 1800kg) + 内收肌夹腿(3×54×8 + 2×61×6, 2028kg) + 平板支撑6×60s + 死虫式6×20",
+        "plyometricsVolume": "20kg杠铃连续跳3×10 + 徒手连续跳3×10 (共60次)",
+        "durationMinutes": 135,
+        "notes": "完美采纳护腰建议：舍弃高危深蹲六阶递减，120×4与130×3次数突破并成功追平150kg顶峰，新增内收肌夹腿防横移拉伤，核心升级6组平板+死虫式零腰椎压迫！"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "足踝缓冲稳定",
+        "patellarTendonNotes": "靠墙静蹲增至5×30s预激，护膝效果极佳",
+        "hipSpineNotes": "新增5组内收肌夹腿强化腹股沟抗横移能力，且核心改用平板+死虫式护腰满分"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "09:50: 4蛋白1蛋黄+1香蕉 | 14:00(图一二三): 阿亲家韩式自助烤肉+巴沙鱼+水果盘(2香蕉+火龙果橙子圣女果) + 2鱼油 + 5g肌酸 | 晚: 2串油边+现煎牛肉饼+生菜番茄",
+        "proteinGPerKg": 1.91,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 3000,
+        "supplementsDetail": "2粒高品质鱼油 + 5g一水肌酸（14:00烤肉大餐后摄入）",
+        "mealsDetail": "09:50(练前快消化升级)：4蛋白+1蛋黄+1根香蕉（~18g蛋白, ~25g碳水, ~5g脂肪, ~220kcal）；14:00(图一图二图三烤肉+水果+2鱼油+5g肌酸)：韩式烤肉(羊排/牛肋/梅花肉/肥牛/巴沙鱼等~450g熟肉,~122g蛋白,~92g脂肪) + 水果盘(2香蕉+红心火龙果+橙子+4圣女果,~62g碳水,~270kcal) => 合计~125g蛋白, ~74g碳水, ~93g脂肪, ~1,635kcal；晚：2串油边+1块现煎牛肉饼+3片生菜1片番茄（~38g蛋白, ~3g碳水, ~33g脂肪, ~465kcal）。周六全天汇总：~181g蛋白(1.91g/kg)、~102g碳水、~131g脂肪、总热量~2,320kcal，对比150kg下肢大日TDEE(~3,200-3,300kcal)依然稳守~880-980kcal净减脂缺口！"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "08:30",
+        "sleepDurationHours": 8.5,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 58,
+        "morningReadinessScore": 8,
+        "cnsExcitement": "high",
+        "sleepNotes": "150kg最大力量后高质量高蛋白肉食回补，注意次日单挑对下肢的叠加负荷"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-11-29T10:32:10.030Z",
+        "overallScore": 95,
+        "statusTag": "150kg深蹲追平巅峰 · 护腰选配与烤肉高蛋白满分",
+        "cnsAcwrEvaluation": "• 力量与安全双丰收：120kg×4×2、130kg×3双双进阶并成功顶起150kg×1！更赞的是听劝舍弃了高危深蹲六阶递减、将保加利亚蹲升至5×30kg×6、新增内收肌夹腿防腹股沟拉伤，并用6组平板+死虫式完全保护了腰椎。\n• 微调点：PAP连续跳建议下回由每组10下精简为每组4-5下极限高度，为冲155kg留出更多CNS电量。",
+        "kineticChainTransfer": "• 内收肌夹腿(最高61kg×6)直接强化2号位横向滑步急停与防拉伤能力。",
+        "prehabProtocol": "• 烤肉+烧烤偏咸偏油，次日多喝水+补钾菜果。",
+        "biochemNutritionPrescription": "周六吃了一顿畅快的韩式烤肉+晚间现煎牛排/油边，却因全程零精制米面、练前只吃轻便蛋+香蕉，全天蛋白高达~181g（1.91g/kg）、总热量仅~2,320kcal，在150kg重训日依然拿下~880-980kcal净减脂缺口！唯一美中不足是碳水偏低(~102g)且脂肪偏高(~131g)，适合偶尔作为周末解压“高脂低碳日”。",
+        "nextDayPrescription": "1. 【周日提醒】：连续高强度下肢后注意动态热身再进场打球。"
+      },
+      "createdAt": "2026-11-28T22:00:00.000+08:00",
+      "updatedAt": "2026-11-29T10:32:10.030Z"
+    },
+    "2026-11-29": {
+      "id": "ath-2026-11-29",
+      "date": "2026-11-29",
+      "basketball": {
+        "modules": [
+          "全场实战"
+        ],
+        "durationMinutes": 85,
+        "rpe": 7,
+        "highIntensityJumps": 65,
+        "decelerations": "11:00-12:30 中等强度篮球单挑百分大战（中途仅休5分钟，85分钟持续攻防一对一）",
+        "contactIntensity": "medium",
+        "notes": "85分钟无间断单挑百分极度考验无氧心肺与脚步耐力，估算消耗~750-900kcal"
+      },
+      "strength": {
+        "phase": "恢复期",
+        "primaryLifts": "今日无力量房训练，周日专项为85分钟篮球单挑百分大战",
+        "plyometricsVolume": "85分钟篮球1v1连续攻防起跳急停",
+        "durationMinutes": 0,
+        "notes": "周六150kg深蹲+周日85m百分单挑构成连续两天极高下肢负荷，周一务必休息或只练上肢！"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "normal",
+        "patellarTendonPain": 2,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "周六重蹲+周日85分钟单挑急停叠加，今晚睡前务必拉伸小腿与足底",
+        "patellarTendonNotes": "关注明早膝下髌腱有无酸紧感，周一禁止再安排下肢跑跳",
+        "hipSpineNotes": "昨晚与今日补充猪蹄胶原蛋白+大量圣女果维C，对肌腱胶原修复非常有益！"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "10:10: 4蛋白1蛋黄+1香蕉 | 13:00(图4-6湘菜): 小炒牛肉/卧蛋各半份 + 红烧猪蹄吃2/3大煲 + 2倍米饭 + 2鱼油 + 5g肌酸 | 15:00-晚: 1整盒圣女果(~480g) + 17:30 纯瘦白吉馍",
+        "proteinGPerKg": 1.69,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 3000,
+        "supplementsDetail": "2粒高品质鱼油 + 5g一水肌酸（13:00赛后随湘菜大餐摄入）",
+        "mealsDetail": "10:10(赛前)：4蛋白+1蛋黄+1香蕉（~18g蛋白, ~25g碳水, ~5g脂肪, ~220kcal）；13:00(图4-6湘菜核准：牛肉/卧蛋各半份 + 大煲红烧猪蹄吃2/3 + 图6两倍米饭 + 2鱼油 + 5g肌酸)：半份小炒牛肉(~30g蛋白,~18g脂肪)+半份油煎卧蛋(~14g蛋白,~18g脂肪)+2/3大煲红烧猪蹄(~62g蛋白[约42g胶原],~72g脂肪,~920kcal)+2份大米饭(~9g蛋白,~120g碳水,~550kcal) => 午餐~115g蛋白, ~136g碳水, ~112g脂肪, ~1,995kcal；15:00至晚：整盒小番茄(~480g, ~105kcal)；17:30：纯瘦白吉馍（~24g蛋白, ~47g碳水, ~9g脂肪, ~365kcal）。全天核准汇总：~161g蛋白(1.69g/kg，其中完全肌蛋白约119g、胶原蛋白约42g)、~228g碳水、~127g脂肪、总热量~2,685kcal，对比85m单挑百分TDEE(~3,050-3,250kcal)仍有~365-565kcal净缺口！"
+      },
+      "recovery": {
+        "bedTime": "23:00",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8.5,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 58,
+        "morningReadinessScore": 8,
+        "cnsExcitement": "normal",
+        "sleepNotes": "周末连续下肢重蹲+85m单挑百分，今晚必须补足蛋白+拉伸下肢+睡满8.5小时"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-11-29T10:38:44.554Z",
+        "overallScore": 88,
+        "statusTag": "85m百分单挑 · 2/3猪蹄拉高热量仍守450kcal缺口",
+        "cnsAcwrEvaluation": "• 实战心肺拉满：周六蹲完150kg，周日还能打完85分钟仅休5分钟的单挑百分大战，说明你的下肢抗疲劳底盘与无氧耐力极强。\n• 下肢过载预防：连续两天重负荷已拉满下肢疲劳，周一（11-30）必须安排休息或纯上肢/拉类补课！",
+        "kineticChainTransfer": "• 意外惊喜组合：中午猪蹄的胶原蛋白 + 下午整盒圣女果丰富的维生素C，在运动营养学里恰好是【肌腱胶原合成黄金CP】，对保护髌腱和跟腱有奇效！",
+        "prehabProtocol": "• 今晚强制恢复：泡沫轴滚压大腿前侧、内收肌与小腿各2分钟 + 多喝600ml白开水排掉湘菜高盐。",
+        "biochemNutritionPrescription": "核准红烧猪蹄吃掉大煲2/3(~920kcal / ~72g脂肪)后，今日全天升至~2,685kcal、脂肪~127g、总蛋白~161g（1.69g/kg，含~42g胶原与~119g完全蛋白），对比85m单挑百分消耗仍稳守~365-565kcal有效减脂缺口！⚠️今晚方案立即调整：绝对不要再喝全脂奶或吃高热加餐；不饿直接封口保缺口，若想补点亮氨酸最多只吃2-3个纯鸡蛋白(~50kcal)或1瓶0脂迈胜(~130kcal)！",
+        "nextDayPrescription": "1. 【今晚18:30后】：补25-35g纯蛋白（无额外油脂）。\n2. 【明日周一（11-30）】：下肢彻底休息，可纯休整或补上上周五缺席的“背部拉类（引体/高位下拉/划船）”。"
+      },
+      "createdAt": "2026-11-29T10:32:10.030Z",
+      "updatedAt": "2026-11-29T10:38:44.554Z"
+    },
+    "2026-11-30": {
+      "id": "ath-2026-11-30",
+      "date": "2026-11-30",
+      "basketball": {
+        "modules": [
+          "恢复"
+        ],
+        "durationMinutes": 0,
+        "rpe": 5,
+        "highIntensityJumps": 0,
+        "decelerations": "下肢100%休假零跑跳冲击，上午50分钟精准补齐上肢背部拉类平衡容量",
+        "contactIntensity": "low",
+        "notes": "完美执行周一规划：下肢彻底休整消化周末150kg深蹲+85m单挑负荷，同时拉回肩袖推拉比"
+      },
+      "strength": {
+        "phase": "力量巩固",
+        "primaryLifts": "高位下拉(54kg×8×2, 61kg×8×2, 总1840kg) + 引体向上(5组×3次, 95kg自重) + 单臂俯身划船(左右各5组×20kg×8, 总1600kg) + 平板支撑(2组×60s)",
+        "plyometricsVolume": "0（下肢完全休整）",
+        "durationMinutes": 50,
+        "notes": "俯身单臂划船升至20kg×8×5组进步显著；下次建议把自重引体向上放在高位下拉之前做，突破每组4-5次！"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "下肢零冲击，周末单挑后的足踝酸痛快速消退",
+        "patellarTendonNotes": "髌腱充分休整",
+        "hipSpineNotes": "大量垂直拉与水平划船有效对抗胸前侧紧张，打开胸椎并稳固投篮肩胛"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "09:20: 4蛋白1蛋黄+1香蕉 | 11:00(图1): 白切鸡+烧鸡腿+生菜+米饭 + 2鱼油 + 5g肌酸 | 13:07(图2-3): 1盒小番茄 + 无糖加浓美式 | 17:00(图4): 双份嫩牛肉+西兰花白菜+煎蛋+少量米饭",
+        "proteinGPerKg": 1.52,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 2800,
+        "supplementsDetail": "2粒高品质鱼油 + 5g一水肌酸（11:00练后午餐随餐服用）",
+        "mealsDetail": "09:20(练前)：4蛋白+1蛋黄+1根香蕉（~18g蛋白, ~25g碳水, ~5g脂肪, ~220kcal）；11:00(图1练后+2鱼油+5g肌酸)：白切鸡+1根烧鸡腿+白灼生菜+1碗米饭（~70g蛋白, ~70g碳水, ~28g脂肪, ~805kcal）；13:07(图2-3)：1盒小番茄(~380g,~80kcal) + 无糖加浓美式(~20kcal)；17:00(图4 按外卖打水嫩化牛肉真实密度校准)：双份外卖嫩牛肉(~200g湿重,~40g蛋白,~12g脂肪,~280kcal)+西兰花白菜(~3.5g蛋白,~65kcal)+1煎蛋(~6.5g蛋白,~110kcal)+少量米饭(~3g蛋白,~36g碳水,~155kcal) => 晚餐精确计~53g蛋白 / ~44g碳水 / ~23g脂肪 / ~610kcal。全天校准汇总：~144g蛋白(1.52g/kg)、~155g碳水、~56.5g脂肪、总热量~1,735kcal，对比50m背部训练日TDEE(~2,600-2,700kcal)缺口达~865-965kcal！今晚若微饿可补1瓶0脂高蛋白奶/迈胜25g PRO或3蛋白把蛋白推至165g+！"
+      },
+      "recovery": {
+        "bedTime": "23:00",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8.5,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 57,
+        "morningReadinessScore": 9,
+        "cnsExcitement": "normal",
+        "sleepNotes": "17:00早早收口且脂肪腰斩至60g，预计明早清晨体重表现亮眼"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-11-30T09:12:40.484Z",
+        "overallScore": 96,
+        "statusTag": "知行合一典范 · 补齐背部拉类×60g低脂排油闭环",
+        "cnsAcwrEvaluation": "• 满分执行力：严格按周一处方让下肢完全放假，并用50分钟紧凑补齐高位下拉+引体+20kg划船全部背部拉类容量，推拉失衡风险清零。\n• 动作排序升级：下次将自重引体向上放在第一位（高位下拉之前），趁背阔肌与握力满血冲击每组4-5次！",
+        "kineticChainTransfer": "• 20kg单臂划船(5×8)强化胸椎抗旋转与篮下卡位护球背肌厚度。",
+        "prehabProtocol": "• 睡前补水600-800ml，利用今天的小番茄+西兰花钾元素把周末烤肉猪蹄的高钠彻底排出。",
+        "biochemNutritionPrescription": "经校准外卖嫩牛肉实际打水湿重（约200g熟重含~40g蛋白，整顿晚餐约~53g蛋白/~610kcal）后，今日全天实收约~144g蛋白（1.52g/kg）、仅~56.5g脂肪与~1,735kcal，制造高达~865-965kcal的纯净排油缺口！若20:00-21:30微饿，可轻松补1瓶0脂高蛋白奶/迈胜25g PRO(~100-130kcal)或3个蛋白(~50kcal)，既把蛋白推上165g+又依然保留~750-850kcal高额缺口！",
+        "nextDayPrescription": "1. 【明日周二（12-01）】：经过今天下肢休整+清爽排油，明天若安排游泳/有氧或轻球场课将感觉步履轻盈。\n2. 【持续巩固】：继续保持15点前喝无糖美式、晚餐西兰花嫩牛肉模板！"
+      },
+      "createdAt": "2026-11-30T09:07:27.693Z",
+      "updatedAt": "2026-11-30T09:12:40.484Z"
     }
   },
   "deletedLogIds": [
