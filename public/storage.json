@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportTime": "2026-12-01T03:17:29.392Z",
+  "exportTime": "2026-12-02T02:56:44.717Z",
   "categories": [
     {
       "id": "cat-ielts-research",
@@ -64,6 +64,58 @@
     }
   ],
   "tasks": [
+    {
+      "id": "task-research-lit-20261201",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 英文学术文献精读与前沿研析 (30分钟)",
+      "completed": true,
+      "targetMinutes": 30,
+      "actualMinutes": 30,
+      "estimatedPomodoros": 1,
+      "completedPomodoros": 1,
+      "notes": "15:20-15:50 下午专注30分钟：沉浸精读英文前沿专业文献，提炼核心研究论点与实验设计方法，同步强化科研阅读与学术英语思维。",
+      "createdAt": "2026-12-01T15:20:00.000+08:00",
+      "completedAt": "2026-12-01T15:50:00.000+08:00"
+    },
+    {
+      "id": "task-hw-study-20261201",
+      "categoryId": "cat-homework-custom",
+      "title": "日常作业与自主研习攻坚完成 (80分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 80,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 3,
+      "notes": "14:00-15:20 下午连续专注80分钟（达成日常作业日标 133%）：高效完成日常专业课程作业与自主专题研习任务。",
+      "createdAt": "2026-12-01T14:00:00.000+08:00",
+      "completedAt": "2026-12-01T15:20:00.000+08:00"
+    },
+    {
+      "id": "task-pol-ch15-study-20261201",
+      "categoryId": "cat-politics-innovation",
+      "title": "任务二: 习概第十五章深入研学与配套练习题 (90分钟)",
+      "completed": true,
+      "targetMinutes": 45,
+      "actualMinutes": 90,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 3,
+      "notes": "10:00-11:30 早间连续专注90分钟（达成任务二日标 200%）：系统研读《习概》第十五章核心理论考点，梳理重要命题并高质量完成配套练习题实战巩固。",
+      "createdAt": "2026-12-01T10:00:00.000+08:00",
+      "completedAt": "2026-12-01T11:30:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261201-basketball",
+      "categoryId": "cat-fitness-workout",
+      "title": "下午篮球中等强度投篮与对抗训练 (90分钟)",
+      "completed": true,
+      "targetMinutes": 90,
+      "actualMinutes": 90,
+      "estimatedPomodoros": 3,
+      "completedPomodoros": 3,
+      "notes": "下午进行1小时30分钟中等强度篮球投篮对抗训练；早4蛋白1蛋黄，午食堂超高蛋白四格餐+番茄蛋花汤+2鱼油+5g肌酸，晚与朋友湘菜馆聚餐补足营养。",
+      "createdAt": "2026-12-01T15:30:00.000+08:00",
+      "completedAt": "2026-12-01T17:00:00.000+08:00"
+    },
     {
       "id": "task-hw-study-20261130",
       "categoryId": "cat-homework-custom",
@@ -1166,6 +1218,66 @@
     }
   ],
   "timeLogs": [
+    {
+      "id": "log-20261201-basketball",
+      "taskId": "task-fit-20261201-basketball",
+      "taskTitle": "下午篮球中等强度投篮对抗训练 (90分钟)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-01T15:30:00.000+08:00",
+      "endTime": "2026-12-01T17:00:00.000+08:00",
+      "durationMinutes": 90,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "下午完成90分钟中等强度投篮与实战对抗训练（估算运动消耗~650-780kcal）。"
+    },
+    {
+      "id": "log-20261201-research-lit",
+      "taskId": "task-research-lit-20261201",
+      "taskTitle": "任务四: 英文学术文献阅读精析 (30分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-01T15:20:00.000+08:00",
+      "endTime": "2026-12-01T15:50:00.000+08:00",
+      "durationMinutes": 30,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "15:20-15:50 英文学术文献精读与核心观点梳理（30分钟，科研与学术英语双促进）"
+    },
+    {
+      "id": "log-20261201-hw-study",
+      "taskId": "task-hw-study-20261201",
+      "taskTitle": "日常作业与自主研习完成 (80分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-01T14:00:00.000+08:00",
+      "endTime": "2026-12-01T15:20:00.000+08:00",
+      "durationMinutes": 80,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "14:00-15:20 高质量完成日常作业与自主研习（80分钟，达成日标 133%）"
+    },
+    {
+      "id": "log-20261201-pol-ch15-study",
+      "taskId": "task-pol-ch15-study-20261201",
+      "taskTitle": "任务二: 习概第十五章研学与配套练习题 (90分钟)",
+      "categoryId": "cat-politics-innovation",
+      "categoryName": "任务二: 习概与双创导论",
+      "categoryColor": "#f59e0b",
+      "categoryIcon": "BookOpen",
+      "startTime": "2026-12-01T10:00:00.000+08:00",
+      "endTime": "2026-12-01T11:30:00.000+08:00",
+      "durationMinutes": 90,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "10:00-11:30 习概第15章深入学习与配套练习题完成（90分钟，达成任务二日标 200%）"
+    },
     {
       "id": "log-20261130-hw-study",
       "taskId": "task-hw-study-20261130",
@@ -3076,6 +3188,20 @@
         "精准背部补课: 10:00-10:50 完成高位下拉+引体+20kg单臂划船(5×8)+平板支撑 (50m)",
         "低脂排油满分: 脂肪由周末130g大幅回落至~56.5g，13:07无糖美式+小番茄排钠，稳守高净缺口"
       ]
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "score": 5,
+      "mood": "🏀📚 文武双全 290m · 习概15章+作业+英文文献+90m篮球+80g蛋白封神盘",
+      "summary": "周二全天学业专注 200 分钟（3小时20分）+ 篮球训练 90 分钟，总高效产出达 290 分钟（4小时50分）！上午10:00-11:30专注90m攻克《习概》第15章并完成配套练习题（日标达成率200%）；下午14:00-15:20专注80m完成日常作业与自主研习（达成率133%），15:20-15:50紧接着精读30m英文学术文献；随后完成90分钟中等强度篮球投篮对抗训练(消耗~700kcal)。饮食方面早4蛋白1蛋黄，午间食堂打出顶级80g蛋白四格盘(+2鱼油+5g肌酸)，晚间聚餐仍全天保持~158g蛋白(1.66g/kg)与~635-835kcal减脂缺口！",
+      "achievements": [
+        "任务二 (习概第15章通关): 10:00-11:30 深入学习习概第15章并完成配套练习题 (90m，日标达成率 200%)",
+        "日常作业与自主研习: 14:00-15:20 高质量完成日常作业与自主研习 (80m，日标达成率 133%)",
+        "任务四 (英文文献精读): 15:20-15:50 沉浸阅读英文学术文献与方法梳理 (30m)",
+        "篮球对抗训练: 下午完成 90 分钟中等强度投篮与对抗训练",
+        "食堂选菜天花板: 午餐彻底避开高脂肥肉炸物，一盘吃出约80g纯优质蛋白",
+        "社交控卡智慧: 早轻晚放策略，聚餐吃爽的同时仍保持~635-835kcal减脂缺口"
+      ]
     }
   },
   "settings": {
@@ -4741,6 +4867,68 @@
       },
       "createdAt": "2026-11-30T09:07:27.693Z",
       "updatedAt": "2026-11-30T09:12:40.484Z"
+    },
+    "2026-12-01": {
+      "id": "ath-2026-12-01",
+      "date": "2026-12-01",
+      "basketball": {
+        "modules": [
+          "投篮专项",
+          "全场实战"
+        ],
+        "durationMinutes": 90,
+        "rpe": 6,
+        "highIntensityJumps": 55,
+        "decelerations": "下午完成90分钟中等强度投篮与对抗训练，攻防跑动与急停投篮负荷饱满",
+        "contactIntensity": "medium",
+        "notes": "周一纯背拉给下肢放假后，周二90分钟篮球对抗跑动精力充沛"
+      },
+      "strength": {
+        "phase": "恢复期",
+        "primaryLifts": "今日无力量房训练，以90分钟中等强度篮球投篮对抗为主",
+        "plyometricsVolume": "90分钟篮球实战跑跳急停",
+        "durationMinutes": 0,
+        "notes": "球场专项负荷恰到好处，估算运动消耗~650-780kcal"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "周一休整后周二球场变向状态良好",
+        "patellarTendonNotes": "髌腱反应稳定，注意对抗后常规拉伸",
+        "hipSpineNotes": "维持良好髋踝灵活性"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "早：4蛋白1蛋黄 | 午(图一)：食堂超高蛋白四格餐(蒸鸡/鱼肉/酱牛肉/四季豆瘦肉/番茄蛋/花菜)+番茄蛋花汤+满碗米饭 + 2鱼油 + 5g肌酸 | 晚：与朋友在十栋家菜馆聚餐补足营养",
+        "proteinGPerKg": 1.66,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 2800,
+        "supplementsDetail": "2粒高品质鱼油 + 5g一水肌酸（午间随食堂正餐服用）",
+        "mealsDetail": "早：4蛋白+1蛋黄（~17g蛋白, ~5g脂肪, ~120kcal）；午(图一核准为鱼肉非白切鸡+2鱼油+5g肌酸)：蒸鸡肉+鱼肉+酱牛肉+四季豆青椒瘦肉+番茄炒蛋+花菜+番茄蛋花汤+满碗米饭（~79g蛋白, ~94g碳水, ~33.5g脂肪, ~995kcal）；晚(十栋家菜馆朋友聚餐估约)：~62g蛋白, ~100g碳水, ~58g脂肪, ~1,150kcal。昨日全天估算汇总：~158g蛋白(1.66g/kg)、~194g碳水、~96.5g脂肪、总热量~2,265kcal(区间2,150-2,380kcal)，对比90m篮球对抗日TDEE(~2,950-3,100kcal)稳守~635-835kcal净减脂缺口！"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 58,
+        "morningReadinessScore": 8,
+        "cnsExcitement": "normal",
+        "sleepNotes": "昨晚湘菜聚餐偏咸，今早(周三)注意多喝白开水排钠"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-02T02:52:08.771Z",
+        "overallScore": 91,
+        "statusTag": "90m篮球对抗+80g蛋白顶级食堂盘 · 聚餐不胖闭环",
+        "cnsAcwrEvaluation": "• 节奏把控极佳：周一给下肢放假只练背，周二立刻上90分钟中等强度篮球对抗，下肢弹性在线且避免连续过载。",
+        "kineticChainTransfer": "• 90分钟投篮对抗强化比赛真实节奏下的体能与出手抗干扰能力。",
+        "prehabProtocol": "• 聚餐后排钠：今日（周三12-02）多喝水2.8-3.0L + 补绿叶菜/小番茄，快速消退湘菜高钠滞留。",
+        "biochemNutritionPrescription": "核准午餐左上角为【鱼肉】后，昨日午餐脂肪进一步压低至仅~33.5g、热量~995kcal且富含优质易消化鱼蛋白与Omega-3！全天估算~158g蛋白（1.66g/kg）、~2,265kcal，稳保~635-835kcal减脂缺口！",
+        "nextDayPrescription": "1. 【今日（周三12-02）饮食】：昨晚聚餐油脂偏高，今天回归低脂清爽（把脂肪压在60g内）即可无缝消化。\n2. 【早间提醒】：若上午有早课/重脑力，4蛋白1蛋黄可配1杯无糖豆浆防上午低血糖。"
+      },
+      "createdAt": "2026-12-02T02:49:03.606Z",
+      "updatedAt": "2026-12-02T02:52:08.771Z"
     }
   },
   "deletedLogIds": [
