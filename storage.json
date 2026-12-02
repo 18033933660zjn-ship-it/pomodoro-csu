@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportTime": "2026-12-02T02:56:44.717Z",
+  "exportTime": "2026-12-02T13:17:16.753Z",
   "categories": [
     {
       "id": "cat-ielts-research",
@@ -64,6 +64,84 @@
     }
   ],
   "tasks": [
+    {
+      "id": "task-ppt-polish-plan-20261202",
+      "categoryId": "cat-research-advance",
+      "title": "晚间计划 (21:20-22:30): 学习任务PPT完善与排版优化",
+      "completed": false,
+      "targetMinutes": 70,
+      "actualMinutes": 0,
+      "estimatedPomodoros": 3,
+      "completedPomodoros": 0,
+      "dueDate": "2026-12-02 22:30",
+      "notes": "计划今日 21:20-22:30（70分钟）对下午及近期学习任务PPT进行深度完善、逻辑精修与视觉排版优化；完成后点击「记完成」或告知即可入账学时。",
+      "createdAt": "2026-12-02T21:15:00.000+08:00"
+    },
+    {
+      "id": "task-ielts-video-20261202",
+      "categoryId": "cat-ielts-research",
+      "title": "任务一: 英语原声视频精听与语感学习 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "17:30-18:30 傍晚专注60分钟：观看优质英文视频进行听力磨耳朵与地道表达积累，巩固英语视听理解与学术语感。",
+      "createdAt": "2026-12-02T17:30:00.000+08:00",
+      "completedAt": "2026-12-02T18:30:00.000+08:00"
+    },
+    {
+      "id": "task-pol-ch16-study-20261202",
+      "categoryId": "cat-politics-innovation",
+      "title": "任务二: 习概第十六章深入研学与配套练习题 (60分钟)",
+      "completed": true,
+      "targetMinutes": 45,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "16:30-17:30 下午专注60分钟（达成任务二日标 133%）：系统学习《习概》第十六章核心理论，梳理重大观点并高质量完成配套练习题巩固。",
+      "createdAt": "2026-12-02T16:30:00.000+08:00",
+      "completedAt": "2026-12-02T17:30:00.000+08:00"
+    },
+    {
+      "id": "task-research-ppt-20261202",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研工作推进与学术PPT制作安排 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "15:00-16:00 下午专注60分钟：梳理科研核心工作节点，规划并落实学术PPT框架设计、页面编排与内容要点搭建。",
+      "createdAt": "2026-12-02T15:00:00.000+08:00",
+      "completedAt": "2026-12-02T16:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-plan-20261202",
+      "categoryId": "cat-homework-custom",
+      "title": "日常任务统筹与全周期学业规划安排 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "10:30-11:30 早上专注60分钟（日常任务日标达成率 100%）：系统梳理近期各科学习进度，统筹规划日常学习任务优先级与时间区块分配。",
+      "createdAt": "2026-12-02T10:30:00.000+08:00",
+      "completedAt": "2026-12-02T11:30:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261202-swim",
+      "categoryId": "cat-fitness-workout",
+      "title": "早间游泳训练: 600m蛙泳 + 100m自由泳 + 40m蝶泳 (40分钟)",
+      "completed": true,
+      "targetMinutes": 40,
+      "actualMinutes": 40,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "08:30空腹游泳完成600m蛙泳+100m自由泳+40m蝶泳(总740m，新增蝶泳爆发力刺激)；10:00拌面加面+2鱼油+5g肌酸，14:30标准无糖美式+整盒小番茄，17:00食堂超高蛋白鱼鸡四格盘。",
+      "createdAt": "2026-12-02T08:30:00.000+08:00",
+      "completedAt": "2026-12-02T09:10:00.000+08:00"
+    },
     {
       "id": "task-research-lit-20261201",
       "categoryId": "cat-research-advance",
@@ -1218,6 +1296,81 @@
     }
   ],
   "timeLogs": [
+    {
+      "id": "log-20261202-ielts-video",
+      "taskId": "task-ielts-video-20261202",
+      "taskTitle": "任务一: 英语视频精听与语感学习 (60分钟)",
+      "categoryId": "cat-ielts-research",
+      "categoryName": "任务一: 雅思基础突破 (200词背写 + 40句读写)",
+      "categoryColor": "#8b5cf6",
+      "categoryIcon": "GraduationCap",
+      "startTime": "2026-12-02T17:30:00.000+08:00",
+      "endTime": "2026-12-02T18:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "17:30-18:30 傍晚专注1小时：开展英语原声视频沉浸精听与口语语料积累。"
+    },
+    {
+      "id": "log-20261202-pol-ch16-study",
+      "taskId": "task-pol-ch16-study-20261202",
+      "taskTitle": "任务二: 习概第十六章研学与配套练习题 (60分钟)",
+      "categoryId": "cat-politics-innovation",
+      "categoryName": "任务二: 习概与双创导论",
+      "categoryColor": "#f59e0b",
+      "categoryIcon": "BookOpen",
+      "startTime": "2026-12-02T16:30:00.000+08:00",
+      "endTime": "2026-12-02T17:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "16:30-17:30 习概第16章深入学习与配套练习题完成（60分钟，达成任务二日标 133%）"
+    },
+    {
+      "id": "log-20261202-research-ppt",
+      "taskId": "task-research-ppt-20261202",
+      "taskTitle": "任务四: 科研工作与PPT制作规划推进 (60分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-02T15:00:00.000+08:00",
+      "endTime": "2026-12-02T16:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "15:00-16:00 下午专注1小时：完成科研工作梳理与PPT制作结构安排及推进。"
+    },
+    {
+      "id": "log-20261202-hw-plan",
+      "taskId": "task-hw-plan-20261202",
+      "taskTitle": "日常任务统筹与学业规划安排 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-02T10:30:00.000+08:00",
+      "endTime": "2026-12-02T11:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "10:30-11:30 早间专注1小时：完成日常任务的统筹梳理与阶段计划安排。"
+    },
+    {
+      "id": "log-20261202-swim",
+      "taskId": "task-fit-20261202-swim",
+      "taskTitle": "游泳训练: 600m蛙泳 + 100m自由泳 + 40m蝶泳 (40分钟)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-02T08:30:00.000+08:00",
+      "endTime": "2026-12-02T09:10:00.000+08:00",
+      "durationMinutes": 40,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "08:30 游泳训练740米：600m蛙泳 + 100m自由泳 + 40m蝶泳（估算消耗~300-350kcal，无落地冲击并新增蝶泳核心波动与肩背发力）。"
+    },
     {
       "id": "log-20261201-basketball",
       "taskId": "task-fit-20261201-basketball",
@@ -3202,6 +3355,20 @@
         "食堂选菜天花板: 午餐彻底避开高脂肥肉炸物，一盘吃出约80g纯优质蛋白",
         "社交控卡智慧: 早轻晚放策略，聚餐吃爽的同时仍保持~635-835kcal减脂缺口"
       ]
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "score": 5,
+      "mood": "🏊‍♂️📚 740m蝶泳排油 + 240m四线学术稳推（晚间PPT优化待启）",
+      "summary": "周三文武高效并行，截止目前已完成运动 40m + 学术专注 240m（4.0小时），总产出 280 分钟！早间08:30完成740m混合泳（首加40m蝶泳，40m），全天低脂鱼肉排油出色（脂肪仅~64.5g，稳守~440-540kcal缺口）。学业方面：10:30-11:30完成日常任务统筹安排(60m)，15:00-16:00推进科研工作与PPT制作安排(60m)，16:30-17:30攻克《习概》第16章及配套练习(60m，达成率133%)，17:30-18:30完成英语视频沉浸学习(60m)；21:20-22:30学习任务PPT完善优化已列入待办计划（70m）。",
+      "achievements": [
+        "日常任务统筹: 10:30-11:30 系统统筹与规划日常学习任务安排 (60m，日标达成率 100%)",
+        "任务四 (科研与PPT安排): 15:00-16:00 完成科研工作与学术PPT制作安排推进 (60m)",
+        "任务二 (习概第16章通关): 16:30-17:30 学习习概第16章并完成配套练习题 (60m，日标达成率 133%)",
+        "任务一 (英语视频精听): 17:30-18:30 观看英文原声视频强化听力与语感输入 (60m)",
+        "泳姿新突破: 08:30-09:10 完成 600m蛙泳 + 100m自由泳 + 40m蝶泳 (740m)",
+        "顶级鱼肉排油: 晚餐大量巴沙鱼/清蒸鱼+白切鸡+南瓜花菜，全天脂肪精准压至~64.5g"
+      ]
     }
   },
   "settings": {
@@ -4929,6 +5096,67 @@
       },
       "createdAt": "2026-12-02T02:49:03.606Z",
       "updatedAt": "2026-12-02T02:52:08.771Z"
+    },
+    "2026-12-02": {
+      "id": "ath-2026-12-02",
+      "date": "2026-12-02",
+      "basketball": {
+        "modules": [
+          "恢复"
+        ],
+        "durationMinutes": 40,
+        "rpe": 6,
+        "highIntensityJumps": 0,
+        "decelerations": "08:30完成740m混合泳(600m蛙泳+100m自由泳+40m蝶泳)，零下肢冲击，高效排酸昨晚90m篮球对抗负荷",
+        "contactIntensity": "low",
+        "notes": "首次加入40m蝶泳强化核心波动与背阔肌爆发，同时下肢关节充分喘息"
+      },
+      "strength": {
+        "phase": "恢复期",
+        "primaryLifts": "今日无力量房训练，以740m混合泳(含40m蝶泳)为主",
+        "plyometricsVolume": "600m蛙泳 + 100m自由泳 + 40m蝶泳",
+        "durationMinutes": 40,
+        "notes": "蝶泳对核心波浪传导与肩袖动态稳定性极具专项收益"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "水中无落地冲击，足踝状态极佳",
+        "patellarTendonNotes": "髌腱零压力恢复",
+        "hipSpineNotes": "蝶泳与蛙泳打开胸椎与肩关节活动度，利于投篮举球高度"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "10:00(图2+图3): 辣椒炒肉炒蛋拌面 + 加一整份面 + 2鱼油 + 5g肌酸 | 14:30(图5+图1): 无糖标准美式 + 整盒小番茄 | 17:00(图4): 食堂高鱼肉四格盘(巴沙鱼/清蒸鱼/白切鸡/花菜南瓜/两碗番茄清汤/满碗米饭)",
+        "proteinGPerKg": 1.43,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 2800,
+        "supplementsDetail": "2粒高品质鱼油 + 5g一水肌酸（10:00游后随拌面摄入）",
+        "mealsDetail": "早(空腹游740m)；10:00(图2+图3加面+2鱼油+5g肌酸)：辣椒炒肉炒蛋拌面+加一整份蒜蓉清面（~40g蛋白, ~143g碳水, ~36g脂肪, ~1,055kcal）；14:30至晚(图5+图1)：标准无糖无奶美式(~10kcal) + 整盒小番茄(~430g, ~4g蛋白, ~19g碳水, ~95kcal)；17:00(图4 国家队级超低脂高鱼肉食堂盘)：大量水煮巴沙鱼+清蒸鱼+白切鸡+手撕鸡胸+花菜南瓜+2碗番茄清汤+满碗米饭（~92g蛋白, ~100g碳水, ~28g脂肪, ~1,020kcal）。全天汇总：~136g蛋白(1.43g/kg)、~262g碳水、~64.5g脂肪、总热量~2,180kcal，对比740m混合泳日TDEE(~2,620-2,720kcal)稳守~440-540kcal干净减脂缺口！"
+      },
+      "recovery": {
+        "bedTime": "23:00",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 57,
+        "morningReadinessScore": 8,
+        "cnsExcitement": "normal",
+        "sleepNotes": "14:30前喝完标准美式不扰睡眠，晚间鱼蛋白极易消化吸收"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-02T13:14:16.705Z",
+        "overallScore": 90,
+        "statusTag": "740m含蝶泳进阶 · 64.5g超低脂但早间缺蛋白",
+        "cnsAcwrEvaluation": "• 游泳能力进阶：总游程突破至740m且首次加入40m蝶泳，大幅强化了肩背拉推协同与核心传导，同时帮昨晚90m篮球对抗排酸。",
+        "kineticChainTransfer": "• 蝶泳波浪核心与双臂划水对提升2号位空中躯干控制力大有裨益。",
+        "prehabProtocol": "• 蝶泳后注意肩袖后束与背阔肌轻拉伸。",
+        "biochemNutritionPrescription": "今天在昨晚湘菜聚餐后迅速将全天脂肪压回仅~64.5g（尤其是图4晚餐几乎全是清蒸鱼/巴沙鱼/白切鸡/花菜南瓜，仅~28g脂就爆出~92g纯蛋白！），稳保~440-540kcal减脂缺口！唯一短板：早上空腹游泳触发了10:00“加整份白面”的碳水反扑，导致17点前蛋白仅40g、全天仅136g(1.43g/kg)。下次泳前吃3-4蛋白垫底、10点不加白面换2蛋/豆浆，直接少吃250kcal精碳且蛋白飙上165g+！",
+        "nextDayPrescription": "1. 【今晚21:13】：若不饿可直接喝水休息；若微饿可补3个蛋白(~50kcal)或1瓶0脂迈胜(~130kcal)推蛋白过160g。\n2. 【明日周四】：经过今天水中排酸与高鱼肉低脂修复，明天球场或力量状态将很饱满。"
+      },
+      "createdAt": "2026-12-02T13:14:16.705Z",
+      "updatedAt": "2026-12-02T13:14:16.705Z"
     }
   },
   "deletedLogIds": [
