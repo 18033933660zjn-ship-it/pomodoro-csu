@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportTime": "2026-12-02T13:17:16.753Z",
+  "exportTime": "2026-12-03T12:26:23.278Z",
   "categories": [
     {
       "id": "cat-ielts-research",
@@ -64,6 +64,71 @@
     }
   ],
   "tasks": [
+    {
+      "id": "task-hw-ppt-polish-20261203",
+      "categoryId": "cat-homework-custom",
+      "title": "日常工作与PPT排版优化完善 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "19:00-20:00 晚间专注60分钟：系统推进日常学习事务整理，对汇报PPT内容结构、逻辑表达与版面细节进行全面优化和完善。",
+      "createdAt": "2026-12-03T19:00:00.000+08:00",
+      "completedAt": "2026-12-03T20:00:00.000+08:00"
+    },
+    {
+      "id": "task-pol-ch17-study-20261203",
+      "categoryId": "cat-politics-innovation",
+      "title": "任务二: 习概第十七章研学与对应练习题 (60分钟)",
+      "completed": true,
+      "targetMinutes": 45,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "14:30-15:30 下午专注60分钟（达成任务二日标 133%）：系统学习《习概》第十七章核心理论体系，梳理关键考点并高质量完成对应章节练习题。",
+      "createdAt": "2026-12-03T14:30:00.000+08:00",
+      "completedAt": "2026-12-03T15:30:00.000+08:00"
+    },
+    {
+      "id": "task-thought-report-20261203",
+      "categoryId": "cat-homework-custom",
+      "title": "日常研习: 思想汇报撰写完成 (90分钟)",
+      "completed": true,
+      "targetMinutes": 90,
+      "actualMinutes": 90,
+      "estimatedPomodoros": 3,
+      "completedPomodoros": 3,
+      "notes": "08:00-09:30 早间连续专注90分钟（达成日常研习日标 150%）：结合近期《习概》系统学习与个人实际感悟，高质量完成思想汇报全文撰写与修改。",
+      "createdAt": "2026-12-03T08:00:00.000+08:00",
+      "completedAt": "2026-12-03T09:30:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261203-basketball",
+      "categoryId": "cat-fitness-workout",
+      "title": "下午篮球控球与中等强度对抗练习 (80分钟)",
+      "completed": true,
+      "targetMinutes": 80,
+      "actualMinutes": 80,
+      "estimatedPomodoros": 3,
+      "completedPomodoros": 3,
+      "notes": "16:00-17:20 进行1小时20分钟中等强度篮球控球与对抗练习。",
+      "createdAt": "2026-12-03T16:00:00.000+08:00",
+      "completedAt": "2026-12-03T17:20:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261203-badminton",
+      "categoryId": "cat-fitness-workout",
+      "title": "上午羽毛球双打中等强度对抗 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "10:00-11:00 羽毛球双打中等强度对抗1小时。",
+      "createdAt": "2026-12-03T10:00:00.000+08:00",
+      "completedAt": "2026-12-03T11:00:00.000+08:00"
+    },
     {
       "id": "task-ppt-polish-plan-20261202",
       "categoryId": "cat-research-advance",
@@ -1296,6 +1361,81 @@
     }
   ],
   "timeLogs": [
+    {
+      "id": "log-20261203-hw-ppt-polish",
+      "taskId": "task-hw-ppt-polish-20261203",
+      "taskTitle": "日常工作与PPT优化完善 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-03T19:00:00.000+08:00",
+      "endTime": "2026-12-03T20:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "19:00-20:00 晚间专注1小时：完成日常工作处理及PPT精修优化与完善。"
+    },
+    {
+      "id": "log-20261203-basketball",
+      "taskId": "task-fit-20261203-basketball",
+      "taskTitle": "下午篮球控球与中等强度对抗 (80分钟)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-03T16:00:00.000+08:00",
+      "endTime": "2026-12-03T17:20:00.000+08:00",
+      "durationMinutes": 80,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "16:00-17:20 中等强度篮球控球与对抗练习80分钟（估算消耗~520-620kcal）。"
+    },
+    {
+      "id": "log-20261203-pol-ch17-study",
+      "taskId": "task-pol-ch17-study-20261203",
+      "taskTitle": "任务二: 习概第十七章研学与配套练习题 (60分钟)",
+      "categoryId": "cat-politics-innovation",
+      "categoryName": "任务二: 习概与双创导论",
+      "categoryColor": "#f59e0b",
+      "categoryIcon": "BookOpen",
+      "startTime": "2026-12-03T14:30:00.000+08:00",
+      "endTime": "2026-12-03T15:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "14:30-15:30 习概第17章深入学习与对应练习题完成（60分钟，达成任务二日标 133%）"
+    },
+    {
+      "id": "log-20261203-badminton",
+      "taskId": "task-fit-20261203-badminton",
+      "taskTitle": "上午羽毛球双打中等强度对抗 (60分钟)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-03T10:00:00.000+08:00",
+      "endTime": "2026-12-03T11:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "10:00-11:00 羽毛球双打中等强度对抗60分钟（估算消耗~360-420kcal）。"
+    },
+    {
+      "id": "log-20261203-thought-report",
+      "taskId": "task-thought-report-20261203",
+      "taskTitle": "日常研习: 思想汇报撰写完成 (90分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-03T08:00:00.000+08:00",
+      "endTime": "2026-12-03T09:30:00.000+08:00",
+      "durationMinutes": 90,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "08:00-09:30 早间专注90分钟：认真完成思想汇报撰写与思想总结提升。"
+    },
     {
       "id": "log-20261202-ielts-video",
       "taskId": "task-ielts-video-20261202",
@@ -3369,6 +3509,20 @@
         "泳姿新突破: 08:30-09:10 完成 600m蛙泳 + 100m自由泳 + 40m蝶泳 (740m)",
         "顶级鱼肉排油: 晚餐大量巴沙鱼/清蒸鱼+白切鸡+南瓜花菜，全天脂肪精准压至~64.5g"
       ]
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "score": 5,
+      "mood": "🏸🏀📚 文武全满 350m · 思想汇报+习概17章+PPT+140m双场×196g蛋白",
+      "summary": "周四文武双线高效拉满！学术专注 210 分钟（3小时30分）+ 双球场实战 140 分钟，全天总高效产出达 350 分钟（5小时50分）！学业方面：早08:00-09:30完成思想汇报撰写(90m)，下午14:30-15:30攻克《习概》第17章及配套练习题(60m，达成率133%)，晚19:00-20:00完成日常工作与PPT优化完善(60m)。体能与营养方面：上午羽毛球双打60m+下午篮球对抗80m（TDEE~3,260kcal），全天摄入~196g蛋白(2.06g/kg)、总热量~2,540kcal，稳斩~640-800kcal减脂缺口！",
+      "achievements": [
+        "日常研习 (思想汇报): 08:00-09:30 高质量完成思想汇报正文撰写 (90m)",
+        "任务二 (习概第17章通关): 14:30-15:30 学习习概第17章并完成对应练习题 (60m，日标达成率 133%)",
+        "日常工作与PPT完善: 19:00-20:00 对日常工作和PPT进行优化完善 (60m)",
+        "羽毛球双打: 10:00-11:00 完成60分钟中等强度双打对抗",
+        "篮球专项: 16:00-17:20 完成80分钟中等强度控球与对抗练习",
+        "高蛋白闭环: 全天蛋白高达~196g(2.06g/kg)，钙与VD3协同补充，稳守~720kcal减脂缺口"
+      ]
     }
   },
   "settings": {
@@ -5157,6 +5311,68 @@
       },
       "createdAt": "2026-12-02T13:14:16.705Z",
       "updatedAt": "2026-12-02T13:14:16.705Z"
+    },
+    "2026-12-03": {
+      "id": "ath-2026-12-03",
+      "date": "2026-12-03",
+      "basketball": {
+        "modules": [
+          "运球突破",
+          "全场实战"
+        ],
+        "durationMinutes": 80,
+        "rpe": 7,
+        "highIntensityJumps": 45,
+        "decelerations": "上午10:00羽毛球双打60m + 下午16:00篮球控球与对抗80m（累计140分钟中等强度双场跑动急停）",
+        "contactIntensity": "medium",
+        "notes": "140分钟双球场实战拉练，运动消耗高达~880-1,040kcal"
+      },
+      "strength": {
+        "phase": "恢复期",
+        "primaryLifts": "今日无力量房训练，以140分钟双球场中等强度对抗为主",
+        "plyometricsVolume": "60m羽毛球双打 + 80m篮球控球对抗",
+        "durationMinutes": 60,
+        "notes": "明日(周五)可根据下肢疲劳度决定上肢力量或休息调整"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "双场140m急停变向后注意小腿与足底拉伸",
+        "patellarTendonNotes": "髌腱负荷可控，晚间补充的312.5mg高吸收乳钙+5µg VD3有利于骨骼强度",
+        "hipSpineNotes": "维持良好髋部灵活性"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "08:30: 4蛋白1蛋黄 | 11:30(图一): 食堂全肉鱼蛋四格盘+米饭+清汤 + 2鱼油 + 5g肌酸 | 18:00(图二): 食堂肉鱼蛋四格盘+米饭+清汤 | 20:00(图三): 蒙牛低脂高钙奶250ml",
+        "proteinGPerKg": 2.06,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 2800,
+        "supplementsDetail": "2粒高品质鱼油 + 5g一水肌酸（11:30随午餐） + 250ml低脂高钙奶(含312.5mg钙+5µg VD3)",
+        "mealsDetail": "08:30：4蛋白+1蛋黄（~17g蛋白, ~5g脂肪, ~120kcal）；11:30(图一+2鱼油+5g肌酸)：巴沙鱼片+红烧猪蹄肉+青椒肉片+番茄炒蛋+香菜肉丝鸡块+满碗米饭+清汤（~85g蛋白, ~97g碳水, ~50g脂肪, ~1,175kcal）；18:00(图二)：香菜肉丝+青椒肉片+番茄炒蛋+巴沙鱼+鸡鸭牛肉+满碗米饭+清汤（~86g蛋白, ~95g碳水, ~45g脂肪, ~1,130kcal）；20:00(图三蒙牛低脂高钙奶250ml)：7.5g蛋白, 13g碳水, 3.25g脂肪, ~113kcal（含312.5mg钙+5µg VD3）。全天汇总：~196g蛋白(2.06g/kg)、~205g碳水、~103g脂肪、总热量~2,540kcal，对比140m双场运动日TDEE(~3,180-3,340kcal)稳斩~640-800kcal干净减脂缺口！"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 58,
+        "morningReadinessScore": 8,
+        "cnsExcitement": "normal",
+        "sleepNotes": "今日午晚两顿食堂绿叶菜很少且脂肪偏高，睡前多喝600ml白开水"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-03T12:24:55.056Z",
+        "overallScore": 92,
+        "statusTag": "140m双场拉练 · 196g蛋白×720kcal减脂日",
+        "cnsAcwrEvaluation": "• 负荷评估：上午60m羽毛球双打+下午80m篮球控球对抗，累计140分钟中等强度场上输出，消耗~880-1,040kcal。",
+        "kineticChainTransfer": "• 球场控运对抗结合强化2号位持球突破与体能对抗。",
+        "prehabProtocol": "• 睡前补水600ml + 小腿股四头肌拉伸各2分钟。",
+        "biochemNutritionPrescription": "今日全天狂吃~196g蛋白（2.06g/kg）且总热量~2,540kcal，在140m双场高消耗下稳稳斩获~640-800kcal减脂缺口！两个微调点：1) 图一图二两顿食堂全打成了“纯肉鱼蛋”，几乎没有绿叶青菜/西兰花且全天脂肪偏高(~103g)，下次匀出一格给清炒青菜/花菜；2) 20:00低脂高钙奶含312.5mg钙+5µg VD3很补骨，但属于3.0g/100mL调制乳（仅7.5g蛋白），下次想补蛋白可换优倍5.0 0脂或迈胜25g PRO。",
+        "nextDayPrescription": "1. 【明日安排（周五12-04）】：周末将临，明天建议安排上肢推拉训练或轻度恢复，避开重腿跑跳。\n2. 【蔬菜补充】：明天两顿正餐务必各留出一格给深色绿叶菜！"
+      },
+      "createdAt": "2026-12-03T12:24:55.056Z",
+      "updatedAt": "2026-12-03T12:24:55.056Z"
     }
   },
   "deletedLogIds": [
