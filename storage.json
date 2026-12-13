@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportTime": "2026-12-06T03:59:52.500Z",
+  "exportTime": "2026-12-13T05:29:02.157Z",
   "categories": [
     {
       "id": "cat-ielts-research",
@@ -64,6 +64,396 @@
     }
   ],
   "tasks": [
+    {
+      "id": "task-hw-ppt-edit-20261212",
+      "categoryId": "cat-homework-custom",
+      "title": "汇报PPT修改与版面精修完善 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "19:00-20:00 专注1小时（60分钟）：持续修改、精修与完善汇报PPT逻辑结构与视觉呈现。",
+      "createdAt": "2026-12-12T19:00:00.000+08:00",
+      "completedAt": "2026-12-12T20:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-organize-20261212",
+      "categoryId": "cat-homework-custom",
+      "title": "日常学习任务梳理与统筹整理 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "16:30-17:30 专注1小时（60分钟）：系统梳理与整理日常学习任务、课程要点与阶段计划。",
+      "createdAt": "2026-12-12T16:30:00.000+08:00",
+      "completedAt": "2026-12-12T17:30:00.000+08:00"
+    },
+    {
+      "id": "task-research-advance-20261212",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研核心推进与文献研读写作 (120分钟)",
+      "completed": true,
+      "targetMinutes": 120,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "14:30-16:30 深度专注2小时（120分钟）：持续推进科研项目核心任务、文献精读梳理与学术写作论证。",
+      "createdAt": "2026-12-12T14:30:00.000+08:00",
+      "completedAt": "2026-12-12T16:30:00.000+08:00"
+    },
+    {
+      "id": "task-hw-ppt-edit-20261211",
+      "categoryId": "cat-homework-custom",
+      "title": "汇报PPT修改与版面精修完善 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "19:00-20:00 专注1小时（60分钟）：持续修改、精修与完善汇报PPT逻辑结构与视觉呈现。",
+      "createdAt": "2026-12-11T19:00:00.000+08:00",
+      "completedAt": "2026-12-11T20:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-organize-20261211",
+      "categoryId": "cat-homework-custom",
+      "title": "日常学习任务梳理与统筹整理 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "16:30-17:30 专注1小时（60分钟）：系统梳理与整理日常学习任务、课程要点与阶段计划。",
+      "createdAt": "2026-12-11T16:30:00.000+08:00",
+      "completedAt": "2026-12-11T17:30:00.000+08:00"
+    },
+    {
+      "id": "task-research-advance-20261211",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研核心推进与文献研读写作 (120分钟)",
+      "completed": true,
+      "targetMinutes": 120,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "14:30-16:30 深度专注2小时（120分钟）：持续推进科研项目核心任务、文献精读梳理与学术写作论证。",
+      "createdAt": "2026-12-11T14:30:00.000+08:00",
+      "completedAt": "2026-12-11T16:30:00.000+08:00"
+    },
+    {
+      "id": "task-hw-ppt-edit-20261210",
+      "categoryId": "cat-homework-custom",
+      "title": "汇报PPT修改与版面精修完善 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "20:00-21:00 专注1小时（60分钟）：持续修改、精修与完善汇报PPT逻辑结构与视觉呈现。",
+      "createdAt": "2026-12-10T20:00:00.000+08:00",
+      "completedAt": "2026-12-10T21:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-organize-20261210",
+      "categoryId": "cat-homework-custom",
+      "title": "日常学习任务梳理与统筹整理 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "19:00-20:00 专注1小时（60分钟）：系统梳理与整理日常学习任务、课程要点与阶段计划。",
+      "createdAt": "2026-12-10T19:00:00.000+08:00",
+      "completedAt": "2026-12-10T20:00:00.000+08:00"
+    },
+    {
+      "id": "task-research-advance-20261210",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研核心推进与文献研读写作 (120分钟)",
+      "completed": true,
+      "targetMinutes": 120,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "16:30-18:30 深度专注2小时（120分钟）：持续推进科研项目核心任务、文献精读梳理与学术写作论证。",
+      "createdAt": "2026-12-10T16:30:00.000+08:00",
+      "completedAt": "2026-12-10T18:30:00.000+08:00"
+    },
+    {
+      "id": "task-hw-ppt-edit-20261209",
+      "categoryId": "cat-homework-custom",
+      "title": "汇报PPT修改与版面精修完善 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "19:30-20:30 专注1小时（60分钟）：持续修改、精修与完善汇报PPT逻辑结构与视觉呈现。",
+      "createdAt": "2026-12-09T19:30:00.000+08:00",
+      "completedAt": "2026-12-09T20:30:00.000+08:00"
+    },
+    {
+      "id": "task-hw-organize-20261209",
+      "categoryId": "cat-homework-custom",
+      "title": "日常学习任务梳理与统筹整理 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "16:00-17:00 专注1小时（60分钟）：系统梳理与整理日常学习任务、课程要点与阶段计划。",
+      "createdAt": "2026-12-09T16:00:00.000+08:00",
+      "completedAt": "2026-12-09T17:00:00.000+08:00"
+    },
+    {
+      "id": "task-research-advance-20261209",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研核心推进与文献研读写作 (120分钟)",
+      "completed": true,
+      "targetMinutes": 120,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "14:00-16:00 深度专注2小时（120分钟）：持续推进科研项目核心任务、文献精读梳理与学术写作论证。",
+      "createdAt": "2026-12-09T14:00:00.000+08:00",
+      "completedAt": "2026-12-09T16:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-ppt-edit-20261208",
+      "categoryId": "cat-homework-custom",
+      "title": "汇报PPT修改与版面精修完善 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "20:00-21:00 专注1小时（60分钟）：持续修改、精修与完善汇报PPT逻辑结构与视觉呈现。",
+      "createdAt": "2026-12-08T20:00:00.000+08:00",
+      "completedAt": "2026-12-08T21:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-organize-20261208",
+      "categoryId": "cat-homework-custom",
+      "title": "日常学习任务梳理与统筹整理 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "14:00-15:00 专注1小时（60分钟）：系统梳理与整理日常学习任务、课程要点与阶段计划。",
+      "createdAt": "2026-12-08T14:00:00.000+08:00",
+      "completedAt": "2026-12-08T15:00:00.000+08:00"
+    },
+    {
+      "id": "task-research-advance-20261208",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研核心推进与文献研读写作 (120分钟)",
+      "completed": true,
+      "targetMinutes": 120,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "09:30-11:30 深度专注2小时（120分钟）：持续推进科研项目核心任务、文献精读梳理与学术写作论证。",
+      "createdAt": "2026-12-08T09:30:00.000+08:00",
+      "completedAt": "2026-12-08T11:30:00.000+08:00"
+    },
+    {
+      "id": "task-hw-ppt-edit-20261207",
+      "categoryId": "cat-homework-custom",
+      "title": "汇报PPT修改与版面精修完善 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "19:00-20:00 专注1小时（60分钟）：持续修改、精修与完善汇报PPT逻辑结构与视觉呈现。",
+      "createdAt": "2026-12-07T19:00:00.000+08:00",
+      "completedAt": "2026-12-07T20:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-organize-20261207",
+      "categoryId": "cat-homework-custom",
+      "title": "日常学习任务梳理与统筹整理 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "16:00-17:00 专注1小时（60分钟）：系统梳理与整理日常学习任务、课程要点与阶段计划。",
+      "createdAt": "2026-12-07T16:00:00.000+08:00",
+      "completedAt": "2026-12-07T17:00:00.000+08:00"
+    },
+    {
+      "id": "task-research-advance-20261207",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研核心推进与文献研读写作 (120分钟)",
+      "completed": true,
+      "targetMinutes": 120,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "14:00-16:00 深度专注2小时（120分钟）：持续推进科研项目核心任务、文献精读梳理与学术写作论证。",
+      "createdAt": "2026-12-07T14:00:00.000+08:00",
+      "completedAt": "2026-12-07T16:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-ppt-edit-20261206",
+      "categoryId": "cat-homework-custom",
+      "title": "汇报PPT修改与版面精修完善 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "19:00-20:00 专注1小时（60分钟）：持续修改、精修与完善汇报PPT逻辑结构与视觉呈现。",
+      "createdAt": "2026-12-06T19:00:00.000+08:00",
+      "completedAt": "2026-12-06T20:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-organize-20261206",
+      "categoryId": "cat-homework-custom",
+      "title": "日常学习任务梳理与统筹整理 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "13:30-14:30 专注1小时（60分钟）：系统梳理与整理日常学习任务、课程要点与阶段计划。",
+      "createdAt": "2026-12-06T13:30:00.000+08:00",
+      "completedAt": "2026-12-06T14:30:00.000+08:00"
+    },
+    {
+      "id": "task-research-advance-20261206",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研核心推进与文献研读写作 (120分钟)",
+      "completed": true,
+      "targetMinutes": 120,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "09:30-11:30 深度专注2小时（120分钟）：持续推进科研项目核心任务、文献精读梳理与学术写作论证。",
+      "createdAt": "2026-12-06T09:30:00.000+08:00",
+      "completedAt": "2026-12-06T11:30:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261212-bball",
+      "categoryId": "cat-fitness-workout",
+      "title": "周六下肢轻激活(100kg深蹲)+2小时篮球投篮对抗 (155分钟)",
+      "completed": true,
+      "targetMinutes": 155,
+      "actualMinutes": 155,
+      "estimatedPomodoros": 5,
+      "completedPomodoros": 5,
+      "notes": "西班牙蹲5×30s + 深蹲60/80×5, 100×5×2(1700kg) + 球馆2小时中低强度投篮对抗；吃烤肉自助+鱼油肌酸牛奶。",
+      "createdAt": "2026-12-12T10:00:00.000+08:00",
+      "completedAt": "2026-12-12T12:35:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261211-upper",
+      "categoryId": "cat-fitness-workout",
+      "title": "周五上肢卧推95kg新PR+高位下拉4×61×10+核心17组 (115分钟)",
+      "completed": true,
+      "targetMinutes": 115,
+      "actualMinutes": 115,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "12:00进场：卧推冲顶95kg×1(新PR!)+90×1+80×4×2 + 引体5×3 + 实力推40×8×3 + 高位下拉54×10+61×10×4(2980kg) + 山羊侧压/反向挺身/转体各5组 + 平板2×60s。",
+      "createdAt": "2026-12-11T12:00:00.000+08:00",
+      "completedAt": "2026-12-11T13:55:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261210-bball",
+      "categoryId": "cat-fitness-workout",
+      "title": "周四3小时中强度投篮训练 (180分钟)",
+      "completed": true,
+      "targetMinutes": 180,
+      "actualMinutes": 180,
+      "estimatedPomodoros": 6,
+      "completedPomodoros": 6,
+      "notes": "13:00-16:00 球馆3小时中强度投篮训练，全天双场210分钟极高燃脂。",
+      "createdAt": "2026-12-10T13:00:00.000+08:00",
+      "completedAt": "2026-12-10T16:00:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261210-badminton",
+      "categoryId": "cat-fitness-workout",
+      "title": "周四早间低强度羽毛球 (30分钟)",
+      "completed": true,
+      "targetMinutes": 30,
+      "actualMinutes": 30,
+      "estimatedPomodoros": 1,
+      "completedPomodoros": 1,
+      "notes": "10:00进行30分钟低强度羽毛球热身与移动。",
+      "createdAt": "2026-12-10T10:00:00.000+08:00",
+      "completedAt": "2026-12-10T10:30:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261209-swim",
+      "categoryId": "cat-fitness-workout",
+      "title": "周三游泳课: 600m蛙泳+100m自由泳 (35分钟)",
+      "completed": true,
+      "targetMinutes": 35,
+      "actualMinutes": 35,
+      "estimatedPomodoros": 1,
+      "completedPomodoros": 1,
+      "notes": "中低强度完成600米蛙泳+100米自由泳，冲刷周二下肢150kg深蹲疲劳。",
+      "createdAt": "2026-12-09T08:30:00.000+08:00",
+      "completedAt": "2026-12-09T09:05:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261208-lower",
+      "categoryId": "cat-fitness-workout",
+      "title": "周二下肢巅峰: 120×5+150×1深蹲(4010kg)+夹腿68kg×3组 (125分钟)",
+      "completed": true,
+      "targetMinutes": 125,
+      "actualMinutes": 125,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "17:00进场：西班牙蹲5×30s + 深蹲(120×5,140×1,150×1,120×4×4, 总4010kg) + 无杠铃跳5×6 + 保加利亚蹲5×30kg×6/侧 + 内收肌54×8,61×8,68×8×3 + 平板6×60s + 死虫式6×20。",
+      "createdAt": "2026-12-08T17:00:00.000+08:00",
+      "completedAt": "2026-12-08T19:05:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261207-soccer",
+      "categoryId": "cat-fitness-workout",
+      "title": "周一低强度足球 (30分钟)",
+      "completed": true,
+      "targetMinutes": 30,
+      "actualMinutes": 30,
+      "estimatedPomodoros": 1,
+      "completedPomodoros": 1,
+      "notes": "10:30踢了半小时低强度足球，全天控卡177.5g高蛋白。",
+      "createdAt": "2026-12-07T10:30:00.000+08:00",
+      "completedAt": "2026-12-07T11:00:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261207-football",
+      "categoryId": "cat-fitness-workout",
+      "title": "低强度足球30分钟",
+      "completed": true,
+      "targetMinutes": 30,
+      "actualMinutes": 30,
+      "estimatedPomodoros": 1,
+      "completedPomodoros": 1,
+      "notes": "约10:30开始，持续30分钟；时段为用户近似时间。",
+      "createdAt": "2026-12-07T10:30:00+08:00",
+      "completedAt": "2026-12-07T11:00:00+08:00"
+    },
+    {
+      "id": "task-fit-20261206-shooting",
+      "categoryId": "cat-fitness-workout",
+      "title": "下午低强度投篮训练与摸高练习 (90分钟)",
+      "completed": true,
+      "targetMinutes": 90,
+      "actualMinutes": 90,
+      "estimatedPomodoros": 3,
+      "completedPomodoros": 3,
+      "notes": "15:30-17:00 进行90分钟低强度投篮训练和简单摸高；11:30食堂午餐+加浓美式，17:20食堂晚餐。",
+      "createdAt": "2026-12-06T15:30:00.000+08:00",
+      "completedAt": "2026-12-06T17:00:00.000+08:00"
+    },
     {
       "id": "task-hw-work-party-20261205",
       "categoryId": "cat-homework-custom",
@@ -1426,6 +1816,456 @@
     }
   ],
   "timeLogs": [
+    {
+      "id": "log-20261212-hw-ppt-edit",
+      "taskId": "task-hw-ppt-edit-20261212",
+      "taskTitle": "日常研习: 修改完善PPT (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-12T19:00:00.000+08:00",
+      "endTime": "2026-12-12T20:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "19:00-20:00 专注60分钟：修改PPT内容与排版细节优化。"
+    },
+    {
+      "id": "log-20261212-hw-organize",
+      "taskId": "task-hw-organize-20261212",
+      "taskTitle": "日常研习: 整理日常学习任务 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-12T16:30:00.000+08:00",
+      "endTime": "2026-12-12T17:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "16:30-17:30 专注60分钟：整理日常学习任务与笔记归档。"
+    },
+    {
+      "id": "log-20261212-research-advance",
+      "taskId": "task-research-advance-20261212",
+      "taskTitle": "任务四: 科研推进 (120分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-12T14:30:00.000+08:00",
+      "endTime": "2026-12-12T16:30:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "14:30-16:30 每日平均2小时科研推进：文献分析与论文研究工作深化。"
+    },
+    {
+      "id": "log-20261212-bball",
+      "taskId": "task-fit-20261212-bball",
+      "taskTitle": "周六下肢轻激活+2h篮球投篮对抗 (155m)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-12T10:00:00.000+08:00",
+      "endTime": "2026-12-12T12:35:00.000+08:00",
+      "durationMinutes": 155,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "西班牙蹲5×30s + 深蹲60/80×5,100×5×2 + 2小时中低强度投篮对抗。"
+    },
+    {
+      "id": "log-20261211-hw-ppt-edit",
+      "taskId": "task-hw-ppt-edit-20261211",
+      "taskTitle": "日常研习: 修改完善PPT (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-11T19:00:00.000+08:00",
+      "endTime": "2026-12-11T20:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "19:00-20:00 专注60分钟：修改PPT内容与排版细节优化。"
+    },
+    {
+      "id": "log-20261211-hw-organize",
+      "taskId": "task-hw-organize-20261211",
+      "taskTitle": "日常研习: 整理日常学习任务 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-11T16:30:00.000+08:00",
+      "endTime": "2026-12-11T17:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "16:30-17:30 专注60分钟：整理日常学习任务与笔记归档。"
+    },
+    {
+      "id": "log-20261211-research-advance",
+      "taskId": "task-research-advance-20261211",
+      "taskTitle": "任务四: 科研推进 (120分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-11T14:30:00.000+08:00",
+      "endTime": "2026-12-11T16:30:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "14:30-16:30 每日平均2小时科研推进：文献分析与论文研究工作深化。"
+    },
+    {
+      "id": "log-20261211-gym-upper",
+      "taskId": "task-fit-20261211-upper",
+      "taskTitle": "周五上肢卧推95kg新PR+高位下拉2980kg (115m)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-11T12:00:00.000+08:00",
+      "endTime": "2026-12-11T13:55:00.000+08:00",
+      "durationMinutes": 115,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "卧推突破95kg×1新PR！实力推40×8×3 + 高位下拉61kg×10×4 + 核心17组。"
+    },
+    {
+      "id": "log-20261210-hw-ppt-edit",
+      "taskId": "task-hw-ppt-edit-20261210",
+      "taskTitle": "日常研习: 修改完善PPT (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-10T20:00:00.000+08:00",
+      "endTime": "2026-12-10T21:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "20:00-21:00 专注60分钟：修改PPT内容与排版细节优化。"
+    },
+    {
+      "id": "log-20261210-hw-organize",
+      "taskId": "task-hw-organize-20261210",
+      "taskTitle": "日常研习: 整理日常学习任务 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-10T19:00:00.000+08:00",
+      "endTime": "2026-12-10T20:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "19:00-20:00 专注60分钟：整理日常学习任务与笔记归档。"
+    },
+    {
+      "id": "log-20261210-research-advance",
+      "taskId": "task-research-advance-20261210",
+      "taskTitle": "任务四: 科研推进 (120分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-10T16:30:00.000+08:00",
+      "endTime": "2026-12-10T18:30:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "16:30-18:30 每日平均2小时科研推进：文献分析与论文研究工作深化。"
+    },
+    {
+      "id": "log-20261210-bball",
+      "taskId": "task-fit-20261210-bball",
+      "taskTitle": "周四3小时中强度投篮训练 (180m)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-10T13:00:00.000+08:00",
+      "endTime": "2026-12-10T16:00:00.000+08:00",
+      "durationMinutes": 180,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "13:00-16:00 3小时中强度投篮训练（消耗~950-1,150kcal）。"
+    },
+    {
+      "id": "log-20261210-badminton",
+      "taskId": "task-fit-20261210-badminton",
+      "taskTitle": "周四早间低强度羽毛球 (30m)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-10T10:00:00.000+08:00",
+      "endTime": "2026-12-10T10:30:00.000+08:00",
+      "durationMinutes": 30,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "10:00 低强度羽毛球30分钟。"
+    },
+    {
+      "id": "log-20261209-hw-ppt-edit",
+      "taskId": "task-hw-ppt-edit-20261209",
+      "taskTitle": "日常研习: 修改完善PPT (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-09T19:30:00.000+08:00",
+      "endTime": "2026-12-09T20:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "19:30-20:30 专注60分钟：修改PPT内容与排版细节优化。"
+    },
+    {
+      "id": "log-20261209-hw-organize",
+      "taskId": "task-hw-organize-20261209",
+      "taskTitle": "日常研习: 整理日常学习任务 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-09T16:00:00.000+08:00",
+      "endTime": "2026-12-09T17:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "16:00-17:00 专注60分钟：整理日常学习任务与笔记归档。"
+    },
+    {
+      "id": "log-20261209-research-advance",
+      "taskId": "task-research-advance-20261209",
+      "taskTitle": "任务四: 科研推进 (120分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-09T14:00:00.000+08:00",
+      "endTime": "2026-12-09T16:00:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "14:00-16:00 每日平均2小时科研推进：文献分析与论文研究工作深化。"
+    },
+    {
+      "id": "log-20261209-swim",
+      "taskId": "task-fit-20261209-swim",
+      "taskTitle": "周三游泳课: 600m蛙泳+100m自由泳 (35m)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-09T08:30:00.000+08:00",
+      "endTime": "2026-12-09T09:05:00.000+08:00",
+      "durationMinutes": 35,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "600m蛙泳+100m自由泳中低强度排酸。"
+    },
+    {
+      "id": "log-20261208-hw-ppt-edit",
+      "taskId": "task-hw-ppt-edit-20261208",
+      "taskTitle": "日常研习: 修改完善PPT (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-08T20:00:00.000+08:00",
+      "endTime": "2026-12-08T21:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "20:00-21:00 专注60分钟：修改PPT内容与排版细节优化。"
+    },
+    {
+      "id": "log-20261208-gym-lower",
+      "taskId": "task-fit-20261208-lower",
+      "taskTitle": "周二下肢巅峰: 120×5+150×1深蹲4010kg (125m)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-08T17:00:00.000+08:00",
+      "endTime": "2026-12-08T19:05:00.000+08:00",
+      "durationMinutes": 125,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "120kg×5新次数PR+150kg×1+4组120×4(4010kg) + 无杠铃跳5×6 + 保加利亚蹲5×30×6 + 夹腿68kg×8×3 + 平板/死虫各6组。"
+    },
+    {
+      "id": "log-20261208-hw-organize",
+      "taskId": "task-hw-organize-20261208",
+      "taskTitle": "日常研习: 整理日常学习任务 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-08T14:00:00.000+08:00",
+      "endTime": "2026-12-08T15:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "14:00-15:00 专注60分钟：整理日常学习任务与笔记归档。"
+    },
+    {
+      "id": "log-20261208-research-advance",
+      "taskId": "task-research-advance-20261208",
+      "taskTitle": "任务四: 科研推进 (120分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-08T09:30:00.000+08:00",
+      "endTime": "2026-12-08T11:30:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "09:30-11:30 每日平均2小时科研推进：文献分析与论文研究工作深化。"
+    },
+    {
+      "id": "log-20261207-hw-ppt-edit",
+      "taskId": "task-hw-ppt-edit-20261207",
+      "taskTitle": "日常研习: 修改完善PPT (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-07T19:00:00.000+08:00",
+      "endTime": "2026-12-07T20:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "19:00-20:00 专注60分钟：修改PPT内容与排版细节优化。"
+    },
+    {
+      "id": "log-20261207-hw-organize",
+      "taskId": "task-hw-organize-20261207",
+      "taskTitle": "日常研习: 整理日常学习任务 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-07T16:00:00.000+08:00",
+      "endTime": "2026-12-07T17:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "16:00-17:00 专注60分钟：整理日常学习任务与笔记归档。"
+    },
+    {
+      "id": "log-20261207-research-advance",
+      "taskId": "task-research-advance-20261207",
+      "taskTitle": "任务四: 科研推进 (120分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-07T14:00:00.000+08:00",
+      "endTime": "2026-12-07T16:00:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "14:00-16:00 每日平均2小时科研推进：文献分析与论文研究工作深化。"
+    },
+    {
+      "id": "log-20261207-soccer",
+      "taskId": "task-fit-20261207-soccer",
+      "taskTitle": "周一低强度足球 (30m)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-07T10:30:00.000+08:00",
+      "endTime": "2026-12-07T11:00:00.000+08:00",
+      "durationMinutes": 30,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "10:30 低强度足球30分钟。"
+    },
+    {
+      "id": "log-20261207-football",
+      "taskId": "task-fit-20261207-football",
+      "taskTitle": "低强度足球30分钟",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-07T10:30:00+08:00",
+      "endTime": "2026-12-07T11:00:00+08:00",
+      "durationMinutes": 30,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "用户报告10:30左右进行低强度足球30分钟；起止时间为近似值。"
+    },
+    {
+      "id": "log-20261206-hw-ppt-edit",
+      "taskId": "task-hw-ppt-edit-20261206",
+      "taskTitle": "日常研习: 修改完善PPT (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-06T19:00:00.000+08:00",
+      "endTime": "2026-12-06T20:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "19:00-20:00 专注60分钟：修改PPT内容与排版细节优化。"
+    },
+    {
+      "id": "log-20261206-shooting-jump",
+      "taskId": "task-fit-20261206-shooting",
+      "taskTitle": "下午低强度投篮训练与简单摸高 (90分钟)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-06T15:30:00.000+08:00",
+      "endTime": "2026-12-06T17:00:00.000+08:00",
+      "durationMinutes": 90,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "15:30-17:00 进行低强度投篮训练与简单摸高90分钟（估算消耗~380-450kcal）。"
+    },
+    {
+      "id": "log-20261206-hw-organize",
+      "taskId": "task-hw-organize-20261206",
+      "taskTitle": "日常研习: 整理日常学习任务 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-06T13:30:00.000+08:00",
+      "endTime": "2026-12-06T14:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "13:30-14:30 专注60分钟：整理日常学习任务与笔记归档。"
+    },
+    {
+      "id": "log-20261206-research-advance",
+      "taskId": "task-research-advance-20261206",
+      "taskTitle": "任务四: 科研推进 (120分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-06T09:30:00.000+08:00",
+      "endTime": "2026-12-06T11:30:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "09:30-11:30 每日平均2小时科研推进：文献分析与论文研究工作深化。"
+    },
     {
       "id": "log-20261205-hw-work-party",
       "taskId": "task-hw-work-party-20261205",
@@ -3687,6 +4527,105 @@
         "核心护腰满分: 周五重蹲后周六用6组平板支撑+6组死虫式零伤护腰",
         "零碳晚餐闭环: 晚餐零米饭双份嫩牛肉+西兰花白菜(~345kcal)，全天~173g蛋白稳斩~775kcal缺口"
       ]
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "score": 5,
+      "mood": "🏀🎯 90m投篮摸高 · 两餐2025kcal稳守700kcal缺口",
+      "summary": "周日下午15:30-17:00完成90分钟低强度投篮训练与简单摸高。全天饮食(午食堂无炸物白切鸡鱼块四格餐+美式、晚食堂花菜鱼肉四格餐+晚饭后1粒SR鱼油+低脂高钙奶+5g肌酸)核准总热量仅~2,060kcal、脂肪仅~78g、蛋白~148g(1.56g/kg)，稳斩~620-740kcal高质量减脂缺口！ 学业方面累计投入240分钟（4.0小时）：科研推进120m + 日常学习任务整理60m + 修改PPT 60m。",
+      "achievements": [
+        "任务四 (科研推进): 09:30-11:30 深度推进科研工作与文献研读 (120m)",
+        "日常研习 (任务整理): 13:30-14:30 系统整理日常学习任务 (60m)",
+        "日常研习 (PPT修改): 19:00-20:00 精修完善汇报PPT (60m)",
+        "投篮与弹性维持: 15:30-17:00 完成90分钟低强度投篮训练与简单摸高",
+        "精准控卡与补剂全勤: 晚饭后补齐1粒SR鱼油+低脂高钙奶+5g肌酸，全天~2,155kcal稳守~580kcal减脂缺口"
+      ]
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "score": 5,
+      "mood": "⚽🥗 轻足球过渡 · 177.5g高蛋白精准减脂",
+      "summary": "周一10:30踢30m低强度足球；全天~177.5g蛋白(1.87g/kg)、~2,090kcal，稳守~480kcal减脂缺口。 学业方面累计投入240分钟（4.0小时）：科研推进120m + 日常学习任务整理60m + 修改PPT 60m。",
+      "achievements": [
+        "任务四 (科研推进): 14:00-16:00 深度推进科研工作与文献研读 (120m)",
+        "日常研习 (任务整理): 16:00-17:00 系统整理日常学习任务 (60m)",
+        "日常研习 (PPT修改): 19:00-20:00 精修完善汇报PPT (60m)",
+        "低强度足球30m恢复",
+        "全天~177.5g高蛋白且热量仅~2,090kcal"
+      ]
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "score": 5,
+      "mood": "🦵🔥 120×5+150×1深蹲(4010kg) · 68kg夹腿3组",
+      "summary": "周二下肢巅峰：深蹲120×5新PR+150×1+4组120×4(4,010kg)，保加利亚蹲5×30kg×6，夹腿68kg×8×3，平板死虫各6组。全天~175.5g蛋白(1.85g/kg)、~2,455kcal，缺口~670kcal。 学业方面累计投入240分钟（4.0小时）：科研推进120m + 日常学习任务整理60m + 修改PPT 60m。",
+      "achievements": [
+        "任务四 (科研推进): 09:30-11:30 深度推进科研工作与文献研读 (120m)",
+        "日常研习 (任务整理): 14:00-15:00 系统整理日常学习任务 (60m)",
+        "日常研习 (PPT修改): 20:00-21:00 精修完善汇报PPT (60m)",
+        "深蹲120kg×5新PR+150kg顶峰(4,010kg)",
+        "夹腿突破至68kg×8×3组"
+      ]
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "score": 4,
+      "mood": "🏊 700m游泳排酸 · 空腹加面致蛋白偏低",
+      "summary": "周三早间600m蛙泳+100m自由泳排酸；全天~1,935kcal稳保缺口，但因空腹游泳加面致蛋白仅~117.5g(1.24g/kg)。 学业方面累计投入240分钟（4.0小时）：科研推进120m + 日常学习任务整理60m + 修改PPT 60m。",
+      "achievements": [
+        "任务四 (科研推进): 14:00-16:00 深度推进科研工作与文献研读 (120m)",
+        "日常研习 (任务整理): 16:00-17:00 系统整理日常学习任务 (60m)",
+        "日常研习 (PPT修改): 19:30-20:30 精修完善汇报PPT (60m)",
+        "700m游泳主动恢复周二深蹲疲劳"
+      ]
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "score": 5,
+      "mood": "🏀🔥 3小时投篮+30m羽毛球 · 1,350kcal暴燃",
+      "summary": "周四10:00羽毛球30m + 13:00-16:00 3小时中强度投篮，合计210m球场训练；全天~173.5g蛋白(1.83g/kg)、~2,180kcal，狂造~1,350kcal缺口。 学业方面累计投入240分钟（4.0小时）：科研推进120m + 日常学习任务整理60m + 修改PPT 60m。",
+      "achievements": [
+        "任务四 (科研推进): 16:30-18:30 深度推进科研工作与文献研读 (120m)",
+        "日常研习 (任务整理): 19:00-20:00 系统整理日常学习任务 (60m)",
+        "日常研习 (PPT修改): 20:00-21:00 精修完善汇报PPT (60m)",
+        "3小时投篮+30m羽毛球(210m)",
+        "全天~173.5g蛋白稳守~1,350kcal缺口"
+      ]
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "score": 5,
+      "mood": "🏋️‍♂️🏆 卧推95kg新PR! · 高位下拉61kg×10×4",
+      "summary": "周五上肢突破：卧推首破95kg×1新PR，实力推40×8×3，高位下拉61kg×10×4(2,980kg)，核心17组。全天~1,870kcal，仅因缺晚餐致蛋白止步126.5g。 学业方面累计投入240分钟（4.0小时）：科研推进120m + 日常学习任务整理60m + 修改PPT 60m。",
+      "achievements": [
+        "任务四 (科研推进): 14:30-16:30 深度推进科研工作与文献研读 (120m)",
+        "日常研习 (任务整理): 16:30-17:30 系统整理日常学习任务 (60m)",
+        "日常研习 (PPT修改): 19:00-20:00 精修完善汇报PPT (60m)",
+        "卧推首破95kg×1个人新纪录",
+        "高位下拉进阶至61kg×10×4组"
+      ]
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "score": 5,
+      "mood": "🏀🥩 100kg轻蹲+2h实战 · 烤肉自助补满",
+      "summary": "周六西班牙蹲+100kg深蹲激活后打2小时投篮对抗，烤肉自助吃满营养，估算~2,530kcal仍守~700kcal缺口。 学业方面累计投入240分钟（4.0小时）：科研推进120m + 日常学习任务整理60m + 修改PPT 60m。",
+      "achievements": [
+        "任务四 (科研推进): 14:30-16:30 深度推进科研工作与文献研读 (120m)",
+        "日常研习 (任务整理): 16:30-17:30 系统整理日常学习任务 (60m)",
+        "日常研习 (PPT修改): 19:00-20:00 精修完善汇报PPT (60m)",
+        "2小时投篮对抗+100kg轻蹲激活",
+        "烤肉自助补足蛋白与恢复能量"
+      ]
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "score": 4,
+      "mood": "🍜 周日休整中 · 晚餐补足高蛋白即闭环",
+      "summary": "周日11:00牛肉杂酱拌面+4蛋白1蛋黄(+牛奶暂计~933kcal/~58.5g蛋白)，今晚再补一顿80-100g纯高蛋白正餐+鱼油肌酸即可完美收官本周。",
+      "achievements": [
+        "本周收获卧推95kg PR与深蹲120×5双重突破"
+      ]
     }
   },
   "settings": {
@@ -5659,6 +6598,495 @@
       },
       "createdAt": "2026-12-05T10:58:55.587Z",
       "updatedAt": "2026-12-06T03:57:28.212Z"
+    },
+    "2026-12-06": {
+      "id": "ath-2026-12-06",
+      "date": "2026-12-06",
+      "basketball": {
+        "modules": [
+          "投篮专项"
+        ],
+        "durationMinutes": 90,
+        "rpe": 5,
+        "highIntensityJumps": 20,
+        "decelerations": "15:30-17:00 低强度投篮训练与简单摸高90分钟，温和激活弹性并磨合出手",
+        "contactIntensity": "low",
+        "notes": "周六下肢休息后，周日安排90分钟低强度投篮+少量摸高，恢复与神经弹性保持兼顾"
+      },
+      "strength": {
+        "phase": "恢复期",
+        "primaryLifts": "今日无力量房训练，以90分钟低强度投篮与简单摸高为主",
+        "plyometricsVolume": "简单摸高跳(约20次轻爆发刺激)",
+        "durationMinutes": 0,
+        "notes": "下肢关节无过载，明日起可精神饱满切入新一周训练"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "足踝轻度弹性刺激，状态良好",
+        "patellarTendonNotes": "低强度投篮与少量摸高对髌腱非常友好",
+        "hipSpineNotes": "维持良好髋部活动度"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "11:30(图一): 食堂四格餐+满碗米饭 + 加浓美式 | 17:20(图二): 食堂四格餐(含花菜鱼肉鸡块)+1碗米饭 + 晚饭后1粒SR鱼油 + 250ml低脂高钙奶 + 5g肌酸 + 13:00 5g德芙海盐零糖黑巧(23kcal)",
+        "proteinGPerKg": 1.56,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 2600,
+        "supplementsDetail": "11:30无糖加浓美式；晚饭后：1粒SR三倍浓缩鱼油(1,000mg EPA+DHA, 15kcal) + 250ml低脂高钙奶(7.5g蛋白, 312.5mg钙+5µg VD3) + 5g一水肌酸",
+        "mealsDetail": "11:30(图一核准为白切鸡+半个蛋白，无炸鸡蛋卷+加浓美式)：食堂四格餐(酱爆肉片/鱼块/番茄炒蛋/鸭胗白切鸡+半个鸡蛋白)+满碗米饭+加浓美式（~70g蛋白, ~93g碳水, ~36g脂肪, ~1,000kcal）；17:20(图二)：食堂四格餐(花菜鱼肉鸡块等)+1碗米饭（~70g蛋白, ~79g碳水, ~37g脂肪, ~930kcal）；晚饭后补剂：1粒SR三倍浓缩鱼油(1.5g脂肪,15kcal) + 1杯250ml低脂高钙奶(7.5g蛋白,13g碳水,3.25g脂肪,113kcal) + 5g肌酸。今日全天最终核准汇总：~148g蛋白(1.56g/kg)、~185g碳水、~78g脂肪、13:00：5g德芙海盐零糖黑巧(1.8g脂肪,2.3g碳水[麦芽糖醇],23kcal)；总热量~2,085kcal，对比90m投篮摸高日TDEE(~2,680-2,800kcal)稳斩~620-740kcal超干净减脂缺口！"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "08:30",
+        "sleepDurationHours": 8.5,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 57,
+        "morningReadinessScore": 9,
+        "cnsExcitement": "normal",
+        "sleepNotes": "周末温和收尾，周一满血开启新一周"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-06T10:49:46.644Z",
+        "overallScore": 93,
+        "statusTag": "90m投篮摸高 · 补剂全勤×580kcal黄金减脂闭环",
+        "cnsAcwrEvaluation": "• 负荷节奏佳：周六上肢休整下肢，周日安排90分钟低强度投篮与简单摸高，既保持了2号位投篮手感与弹性激活，又没给膝踝制造过载。",
+        "kineticChainTransfer": "• 简单摸高刺激神经征召率(RFD)，有助于维持弹跳微神经记忆。",
+        "prehabProtocol": "• 晚间小腿股四头肌轻拉伸即可。",
+        "biochemNutritionPrescription": "核准午餐左上角为【白切鸡+半个蛋白】(无油炸鸡与蛋卷)后，今日全天脂肪进一步压低至仅~78g，总热量仅~2,060kcal，蛋白~148g（1.56g/kg），搭配晚间1粒SR鱼油+低脂高钙奶+5g肌酸，稳斩~620-740kcal纯净减脂缺口！",
+        "nextDayPrescription": "1. 【今晚补剂】：随晚间或睡前补1粒SR鱼油+5g肌酸。\n2. 【明日周一（12-07）】：下肢休整充分，可正常安排体育课或力量训练。"
+      },
+      "createdAt": "2026-12-06T10:43:42.328Z",
+      "updatedAt": "2026-12-06T10:52:39.456Z"
+    },
+    "2026-12-07": {
+      "id": "ath-2026-12-07",
+      "date": "2026-12-07",
+      "basketball": {
+        "modules": [
+          "恢复"
+        ],
+        "durationMinutes": 30,
+        "rpe": 4,
+        "highIntensityJumps": 0,
+        "decelerations": "10:30低强度足球30分钟",
+        "contactIntensity": "low",
+        "notes": "轻松有氧过渡"
+      },
+      "strength": {
+        "phase": "恢复期",
+        "primaryLifts": "无力量训练（30m低强度足球）",
+        "plyometricsVolume": "0",
+        "durationMinutes": 0,
+        "notes": "为周二下肢150kg蓄力"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "良好",
+        "patellarTendonNotes": "无痛",
+        "hipSpineNotes": "良好"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "09:00: 4蛋白1蛋黄 | 12:00(图1): 食堂巴沙鱼肉丝花菜饭 + 1鱼油 + 5g肌酸 | 16:00(图2): 白切鸡烧鸡腿生菜饭 | 18:30: 2蛋白+1杯牛奶",
+        "proteinGPerKg": 1.87,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 2600,
+        "supplementsDetail": "1粒SR鱼油 + 5g肌酸 + 250ml低脂高钙奶",
+        "mealsDetail": "早4蛋白1蛋黄(~120kcal) + 午图1(~1,045kcal,+82g蛋白) + 16:00图2(~775kcal,+64g蛋白) + 18:30 2蛋白1奶(~147kcal,+14.5g蛋白)。全天~177.5g蛋白(1.87g/kg)、~173g碳水、~73g脂肪、~2,090kcal，缺口~430-530kcal。"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 57,
+        "morningReadinessScore": 9,
+        "cnsExcitement": "normal",
+        "sleepNotes": "良好"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-13T05:20:33.785Z",
+        "overallScore": 94,
+        "statusTag": "轻足球过渡 · 177.5g高蛋白精准减脂",
+        "cnsAcwrEvaluation": "• 负荷极轻，完美蓄力。",
+        "kineticChainTransfer": "• 保持有氧活性。",
+        "prehabProtocol": "• 常规拉伸。",
+        "biochemNutritionPrescription": "177.5g蛋白(1.87g/kg)配仅~2,090kcal，极其干净。",
+        "nextDayPrescription": "1. 周二可冲大重量深蹲。"
+      },
+      "createdAt": "2026-12-13T05:20:33.785Z",
+      "updatedAt": "2026-12-13T05:20:33.785Z"
+    },
+    "2026-12-08": {
+      "id": "ath-2026-12-08",
+      "date": "2026-12-08",
+      "basketball": {
+        "modules": [
+          "恢复"
+        ],
+        "durationMinutes": 0,
+        "rpe": 8,
+        "highIntensityJumps": 30,
+        "decelerations": "深蹲组间无杠铃连续跳5×6(30次)",
+        "contactIntensity": "low",
+        "notes": "125m重装下肢日"
+      },
+      "strength": {
+        "phase": "最大力量",
+        "primaryLifts": "西班牙蹲5×30s + 深蹲(60/80/100×5, 120×5, 140×1, 150×1, 120×4×4, 总4010kg) + 保加利亚蹲5×30kg×6/侧 + 内收肌(54/61×8, 68×8×3, 2552kg) + 平板6×60s + 死虫式6×20",
+        "plyometricsVolume": "无杠铃跳5×6",
+        "durationMinutes": 125,
+        "notes": "120kg×5新次数PR+150kg×1+4010kg总容量！夹腿68kg×8升至3组！"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "良好",
+        "patellarTendonNotes": "西班牙蹲预激护膝出色",
+        "hipSpineNotes": "平板+死虫式护腰满分"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "09:00: 4蛋白1蛋黄1奶 | 12:00(图4): 食堂四格餐+米饭 + 1鱼油 + 5g肌酸 | 19:20(图3): 大盘鸡拌面+4水煮蛋",
+        "proteinGPerKg": 1.85,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 3000,
+        "supplementsDetail": "1粒SR鱼油 + 5g肌酸 + 250ml奶",
+        "mealsDetail": "早4蛋白1蛋黄1奶(~233kcal) + 午图4(~1,090kcal,+76g蛋白) + 19:20图3大盘鸡拌面+4蛋(~1,130kcal,+75g蛋白)。全天~175.5g蛋白(1.85g/kg)、~199g碳水、~104g脂肪、~2,455kcal，对比TDEE(~3,050-3,200kcal)稳斩~600-750kcal缺口！"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 58,
+        "morningReadinessScore": 8,
+        "cnsExcitement": "high",
+        "sleepNotes": "良好"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-13T05:20:33.785Z",
+        "overallScore": 95,
+        "statusTag": "120×5+150×1(4010kg) · 175.5g蛋白稳减脂",
+        "cnsAcwrEvaluation": "• 深蹲120kg×5新PR+150kg顶峰+4组120×4，总容量重回4010kg且零伤护腰。",
+        "kineticChainTransfer": "• 夹腿68kg×8×3极大强化横移防守稳定性。",
+        "prehabProtocol": "• 泡沫轴滚压股四头肌。",
+        "biochemNutritionPrescription": "175.5g蛋白配~2,455kcal，稳守~600-750kcal减脂窗口。",
+        "nextDayPrescription": "1. 周三早8点游泳排酸。"
+      },
+      "createdAt": "2026-12-13T05:20:33.785Z",
+      "updatedAt": "2026-12-13T05:20:33.785Z"
+    },
+    "2026-12-09": {
+      "id": "ath-2026-12-09",
+      "date": "2026-12-09",
+      "basketball": {
+        "modules": [
+          "恢复"
+        ],
+        "durationMinutes": 35,
+        "rpe": 5,
+        "highIntensityJumps": 0,
+        "decelerations": "早间600m蛙泳+100m自由泳",
+        "contactIntensity": "low",
+        "notes": "游泳主动恢复周二4010kg重蹲"
+      },
+      "strength": {
+        "phase": "恢复期",
+        "primaryLifts": "无力量训练（700m游泳）",
+        "plyometricsVolume": "0",
+        "durationMinutes": 35,
+        "notes": "水中排酸"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "舒缓",
+        "patellarTendonNotes": "恢复良好",
+        "hipSpineNotes": "良好"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "早：空腹游泳 | 游后(图5): 辣椒炒肉拌面+半份肉炒蛋+半份面 + 1鱼油 + 5g肌酸 | 晚(图6): 食堂鱼鸡蛋花菜饭 + 1瓶奶",
+        "proteinGPerKg": 1.24,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 2600,
+        "supplementsDetail": "1粒SR鱼油 + 5g肌酸 + 250ml奶",
+        "mealsDetail": "游后图5拌面+加半份面(~920kcal,+36g蛋白) + 晚图6食堂盘(~900kcal,+74g蛋白) + 牛奶(~113kcal)。全天~117.5g蛋白(1.24g/kg偏低)、~203g碳水、~71g脂肪、~1,935kcal，缺口~615-715kcal。"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 57,
+        "morningReadinessScore": 8,
+        "cnsExcitement": "normal",
+        "sleepNotes": "游泳排酸日"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-13T05:20:33.785Z",
+        "overallScore": 86,
+        "statusTag": "700m游泳排酸 · 空腹加面致蛋白偏低(117.5g)",
+        "cnsAcwrEvaluation": "• 700m游泳对周二4010kg深蹲后排酸非常及时。",
+        "kineticChainTransfer": "• 关节减压。",
+        "prehabProtocol": "• 注意泳前垫蛋白。",
+        "biochemNutritionPrescription": "空腹游泳+拌面加面使全天蛋白仅117.5g(1.24g/kg)偏低，以后泳前至少吃3-4蛋白！",
+        "nextDayPrescription": "1. 周四恢复球场训练。"
+      },
+      "createdAt": "2026-12-13T05:20:33.785Z",
+      "updatedAt": "2026-12-13T05:20:33.785Z"
+    },
+    "2026-12-10": {
+      "id": "ath-2026-12-10",
+      "date": "2026-12-10",
+      "basketball": {
+        "modules": [
+          "投篮专项"
+        ],
+        "durationMinutes": 180,
+        "rpe": 7,
+        "highIntensityJumps": 90,
+        "decelerations": "上午10:00羽毛球30m + 下午13:00-16:00 3小时中强度投篮训练",
+        "contactIntensity": "low",
+        "notes": "全天球场累计210分钟(3.5小时)，消耗极大(~1,130-1,360kcal)"
+      },
+      "strength": {
+        "phase": "恢复期",
+        "primaryLifts": "无力量房训练（210m球场专项）",
+        "plyometricsVolume": "3小时中强度投篮+30m羽毛球",
+        "durationMinutes": 30,
+        "notes": "下肢与肩袖耐久拉练"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "normal",
+        "patellarTendonPain": 2,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "3.5小时场上跑跳后注意拉伸小腿",
+        "patellarTendonNotes": "关注膝下疲劳度",
+        "hipSpineNotes": "良好"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "08:00: 4蛋白1蛋黄 | 午(图7): 食堂四格餐 | 晚(图8): 食堂四格餐 + 1鱼油 + 5g肌酸 + 1瓶奶",
+        "proteinGPerKg": 1.83,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 3200,
+        "supplementsDetail": "1粒SR鱼油 + 5g肌酸 + 250ml奶",
+        "mealsDetail": "早4蛋白1蛋黄(~120kcal) + 午图7(~950kcal,+74g蛋白) + 晚图8(~995kcal,+75g蛋白) + 奶(~113kcal)。全天~173.5g蛋白(1.83g/kg)、~179g碳水、~84g脂肪、~2,180kcal，对比210m球场日TDEE(~3,450-3,650kcal)缺口达~1,270-1,470kcal！"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 58,
+        "morningReadinessScore": 8,
+        "cnsExcitement": "normal",
+        "sleepNotes": "3.5小时球场拉练后注意补水"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-13T05:20:33.785Z",
+        "overallScore": 91,
+        "statusTag": "210m超长投篮拉练 · 173.5g蛋白×1,350kcal猛燃脂",
+        "cnsAcwrEvaluation": "• 3小时中强度投篮+30m羽毛球，消耗爆表。",
+        "kineticChainTransfer": "• 2号位极致投篮肌肉记忆打磨。",
+        "prehabProtocol": "• 拉伸小腿与投篮肩。",
+        "biochemNutritionPrescription": "173.5g蛋白稳住瘦体重，~1,350kcal缺口极为凶猛！",
+        "nextDayPrescription": "1. 周五转入上肢力量让下肢喘息。"
+      },
+      "createdAt": "2026-12-13T05:20:33.785Z",
+      "updatedAt": "2026-12-13T05:20:33.785Z"
+    },
+    "2026-12-11": {
+      "id": "ath-2026-12-11",
+      "date": "2026-12-11",
+      "basketball": {
+        "modules": [
+          "恢复"
+        ],
+        "durationMinutes": 0,
+        "rpe": 8,
+        "highIntensityJumps": 0,
+        "decelerations": "周五大重量上肢推拉+后链核心17组，下肢休息消化周四210m跑跳",
+        "contactIntensity": "low",
+        "notes": "卧推突破95kg×1新PR！"
+      },
+      "strength": {
+        "phase": "最大力量",
+        "primaryLifts": "卧推(20/40/60×5, 80×4, 90×1, 95×1新PR!, 80×4, 1425kg) + 引体5×3 + 实力推(20×8,30×8,40×8×3, 1360kg) + 高位下拉(54×10,61×10×4, 2980kg) + 山羊侧压15×8×5 + 反向挺身10×10×5 + 俄罗斯转体10×10×5 + 平板2×60s",
+        "plyometricsVolume": "0",
+        "durationMinutes": 115,
+        "notes": "卧推成功首破95kg×1！高位下拉进阶至61kg×10×4组(2,980kg)！"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "下肢休整充分",
+        "patellarTendonNotes": "恢复良好",
+        "hipSpineNotes": "推拉平衡极佳"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "10:00: 纯瘦白吉馍 | 15:00(图9): 半只白切鸡+烧鸭叉烧大盘饭 + 1鱼油 + 5g肌酸 + 1瓶奶",
+        "proteinGPerKg": 1.33,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 2800,
+        "supplementsDetail": "1粒SR鱼油 + 5g肌酸 + 250ml奶",
+        "mealsDetail": "10:00纯瘦白吉馍(~365kcal,+24g蛋白) + 15:00图9白切鸡烧鸭叉烧大盘饭(~1,390kcal,+95g蛋白) + 牛奶(~113kcal)。全天仅两餐~126.5g蛋白(1.33g/kg偏低)、~175g碳水、~72g脂肪、~1,870kcal，缺口~980-1,130kcal。"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "08:00",
+        "sleepDurationHours": 8.5,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 58,
+        "morningReadinessScore": 8,
+        "cnsExcitement": "high",
+        "sleepNotes": "冲破95kg卧推PR后若能补一顿高蛋白晚餐就完美了"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-13T05:20:33.785Z",
+        "overallScore": 91,
+        "statusTag": "卧推95kg新PR! · 缺晚餐致蛋白止步126.5g",
+        "cnsAcwrEvaluation": "• 绝对力量里程碑：卧推首破95kg×1！高位下拉61kg拉满4组10次(2,980kg)！",
+        "kineticChainTransfer": "• 推拉容量与核心17组完美协同。",
+        "prehabProtocol": "• 胸背拉伸。",
+        "biochemNutritionPrescription": "唯一遗憾是15:00吃完白切鸡烧鸭饭后晚上没再补蛋白，导致95kg卧推突破日蛋白仅126.5g(1.33g/kg)，下次大重量日晚上至少喝1瓶高蛋白奶/吃4个蛋白！",
+        "nextDayPrescription": "1. 周六安排轻度蹲腿+球场对抗。"
+      },
+      "createdAt": "2026-12-13T05:20:33.785Z",
+      "updatedAt": "2026-12-13T05:20:33.785Z"
+    },
+    "2026-12-12": {
+      "id": "ath-2026-12-12",
+      "date": "2026-12-12",
+      "basketball": {
+        "modules": [
+          "全场实战",
+          "投篮专项"
+        ],
+        "durationMinutes": 120,
+        "rpe": 6,
+        "highIntensityJumps": 50,
+        "decelerations": "深蹲100kg轻激活后打2小时中低强度投篮对抗",
+        "contactIntensity": "medium",
+        "notes": "累计155分钟，消耗极佳"
+      },
+      "strength": {
+        "phase": "爆发力转化",
+        "primaryLifts": "西班牙蹲5×30s + 深蹲60/80×5, 100×5×2(1700kg)",
+        "plyometricsVolume": "2小时中低强度投篮对抗",
+        "durationMinutes": 35,
+        "notes": "聪明控制深蹲量给2小时篮球留足电量"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "良好",
+        "patellarTendonNotes": "西班牙蹲护膝",
+        "hipSpineNotes": "良好"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "早：4蛋白1蛋黄 | 练后：烤肉自助(吃满所需营养) + 1鱼油 + 5g肌酸 + 1瓶奶",
+        "proteinGPerKg": 1.84,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 3000,
+        "supplementsDetail": "1粒SR鱼油 + 5g肌酸 + 250ml奶",
+        "mealsDetail": "早4蛋白1蛋黄(~120kcal,+17g蛋白) + 烤肉自助合理补足估算(~2,300kcal,+150g蛋白) + 奶(~113kcal)。全天估算~175g蛋白(1.84g/kg)、~2,530kcal，对比155m训练+篮球TDEE(~3,150-3,350kcal)稳保~600-800kcal减脂窗口！"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "08:30",
+        "sleepDurationHours": 9,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 57,
+        "morningReadinessScore": 9,
+        "cnsExcitement": "normal",
+        "sleepNotes": "周六烤肉补足能量+9小时睡眠，今日状态满格"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-13T05:20:33.785Z",
+        "overallScore": 93,
+        "statusTag": "100kg轻蹲激活+2h实战 · 烤肉自助补满能量",
+        "cnsAcwrEvaluation": "• 周五115m上肢大消耗后，周六用100kg轻蹲激活接2小时投篮对抗，节奏极其合理。",
+        "kineticChainTransfer": "• 球场实战耐力在线。",
+        "prehabProtocol": "• 补水排钠。",
+        "biochemNutritionPrescription": "烤肉自助补回周五缺失的蛋白与油脂，全天估算仍在~600-800kcal有效缺口内。",
+        "nextDayPrescription": "1. 周日休整或轻投篮。"
+      },
+      "createdAt": "2026-12-13T05:20:33.785Z",
+      "updatedAt": "2026-12-13T05:20:33.785Z"
+    },
+    "2026-12-13": {
+      "id": "ath-2026-12-13",
+      "date": "2026-12-13",
+      "basketball": {
+        "modules": [
+          "恢复"
+        ],
+        "durationMinutes": 0,
+        "rpe": 2,
+        "highIntensityJumps": 0,
+        "decelerations": "周日截至13:19休息恢复中",
+        "contactIntensity": "low",
+        "notes": "待晚间补充活动或休息记录"
+      },
+      "strength": {
+        "phase": "恢复期",
+        "primaryLifts": "今日暂未训练",
+        "plyometricsVolume": "0",
+        "durationMinutes": 0,
+        "notes": "本周已完成3次健身房+多次球场游泳，今日宜恢复"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "良好",
+        "patellarTendonNotes": "良好",
+        "hipSpineNotes": "良好"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "11:00(图十): 红烧牛肉杂酱豌豆拌面 + 4蛋白1蛋黄 (+每日1瓶250ml低脂高钙奶)",
+        "proteinGPerKg": 0.62,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 1500,
+        "supplementsDetail": "今日13:19前尚未提及鱼油肌酸，记得随餐补1粒SR鱼油+5g肌酸；计入每日250ml低脂高钙奶",
+        "mealsDetail": "11:00(图十+4蛋白1蛋黄)：红烧牛肉杂酱豌豆拌面(~34g蛋白,~78g碳水,~28g脂肪,~700kcal) + 4蛋白1蛋黄(~17g蛋白,~5g脂肪,~120kcal)；若计入每日1瓶牛奶(+7.5g蛋白,+13g碳水,+113kcal)，截至13:19暂计~58.5g蛋白(0.62g/kg)、~91g碳水、~36g脂肪、~933kcal（今晚务必吃一顿高蛋白瘦肉晚餐+蔬菜！）。"
+      },
+      "recovery": {
+        "bedTime": "23:30",
+        "wakeTime": "09:00",
+        "sleepDurationHours": 9,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 57,
+        "morningReadinessScore": 9,
+        "cnsExcitement": "normal",
+        "sleepNotes": "周日休整日"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-13T05:20:33.785Z",
+        "overallScore": 88,
+        "statusTag": "周日午后进行中 · 晚餐需补80-100g高纯度蛋白",
+        "cnsAcwrEvaluation": "• 本周已完成卧推95kg PR+深蹲120×5+3.5h投篮，今日休息极佳。",
+        "kineticChainTransfer": "• 蓄力下周。",
+        "prehabProtocol": "• 拉伸放松。",
+        "biochemNutritionPrescription": "截至13:19仅摄入~58.5g蛋白/~933kcal，今晚17:00-18:00建议安排一顿80-100g高蛋白低脂正餐（如全去皮双鸡腿双鸭腿+卤鸡排 或 食堂巴沙鱼蒸鸡四格盘 + 1粒SR鱼油 + 5g肌酸），把全天拉到150-160g蛋白与~1,850kcal黄金休息日线！",
+        "nextDayPrescription": "1. 今晚补足纯瘦肉蛋白+绿叶菜+鱼油肌酸。"
+      },
+      "createdAt": "2026-12-13T05:20:33.785Z",
+      "updatedAt": "2026-12-13T05:20:33.785Z"
     }
   },
   "deletedLogIds": [
