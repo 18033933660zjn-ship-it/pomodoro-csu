@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportTime": "2026-12-13T05:29:02.157Z",
+  "exportTime": "2026-12-14T08:52:23.847Z",
   "categories": [
     {
       "id": "cat-ielts-research",
@@ -64,6 +64,45 @@
     }
   ],
   "tasks": [
+    {
+      "id": "task-hw-ppt-edit-20261213",
+      "categoryId": "cat-homework-custom",
+      "title": "汇报PPT修改与版面精修完善 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "19:00-20:00 晚间专注1小时（60分钟）：持续修改、精修与完善汇报PPT逻辑结构与视觉呈现。",
+      "createdAt": "2026-12-13T19:00:00.000+08:00",
+      "completedAt": "2026-12-13T20:00:00.000+08:00"
+    },
+    {
+      "id": "task-hw-organize-20261213",
+      "categoryId": "cat-homework-custom",
+      "title": "日常学习任务梳理与统筹整理 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "16:30-17:30 下午专注1小时（60分钟）：系统梳理与整理日常学习任务、课程要点与阶段计划。",
+      "createdAt": "2026-12-13T16:30:00.000+08:00",
+      "completedAt": "2026-12-13T17:30:00.000+08:00"
+    },
+    {
+      "id": "task-research-advance-20261213",
+      "categoryId": "cat-research-advance",
+      "title": "任务四: 科研核心推进与文献研读写作 (120分钟)",
+      "completed": true,
+      "targetMinutes": 120,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 4,
+      "completedPomodoros": 4,
+      "notes": "14:30-16:30 下午深度专注2小时（120分钟）：持续推进科研项目核心任务、文献精读梳理与学术写作论证。",
+      "createdAt": "2026-12-13T14:30:00.000+08:00",
+      "completedAt": "2026-12-13T16:30:00.000+08:00"
+    },
     {
       "id": "task-hw-ppt-edit-20261212",
       "categoryId": "cat-homework-custom",
@@ -1816,6 +1855,51 @@
     }
   ],
   "timeLogs": [
+    {
+      "id": "log-20261213-hw-ppt-edit",
+      "taskId": "task-hw-ppt-edit-20261213",
+      "taskTitle": "日常研习: 修改完善PPT (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-13T19:00:00.000+08:00",
+      "endTime": "2026-12-13T20:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "19:00-20:00 专注60分钟：修改PPT内容与排版细节优化。"
+    },
+    {
+      "id": "log-20261213-hw-organize",
+      "taskId": "task-hw-organize-20261213",
+      "taskTitle": "日常研习: 整理日常学习任务 (60分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-13T16:30:00.000+08:00",
+      "endTime": "2026-12-13T17:30:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "16:30-17:30 专注60分钟：整理日常学习任务与笔记归档。"
+    },
+    {
+      "id": "log-20261213-research-advance",
+      "taskId": "task-research-advance-20261213",
+      "taskTitle": "任务四: 科研推进 (120分钟)",
+      "categoryId": "cat-research-advance",
+      "categoryName": "任务四: 科研推进 (文献研读与论文写作)",
+      "categoryColor": "#ec4899",
+      "categoryIcon": "FileText",
+      "startTime": "2026-12-13T14:30:00.000+08:00",
+      "endTime": "2026-12-13T16:30:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "14:30-16:30 专注2小时科研推进：文献分析与论文研究工作深化。"
+    },
     {
       "id": "log-20261212-hw-ppt-edit",
       "taskId": "task-hw-ppt-edit-20261212",
@@ -4620,10 +4704,13 @@
     },
     "2026-12-13": {
       "date": "2026-12-13",
-      "score": 4,
-      "mood": "🍜 周日休整中 · 晚餐补足高蛋白即闭环",
-      "summary": "周日11:00牛肉杂酱拌面+4蛋白1蛋黄(+牛奶暂计~933kcal/~58.5g蛋白)，今晚再补一顿80-100g纯高蛋白正餐+鱼油肌酸即可完美收官本周。",
+      "score": 5,
+      "mood": "🍜📚 周日体能休整 × 240m学术推进（科研2h+任务整理1h+PPT1h）",
+      "summary": "周日休息日：11:00牛肉拌面+4蛋白1蛋黄，午后6个土鸡蛋糕+加浓美式，晚餐食堂清蒸鱼西兰花四格盘+每日低脂高钙奶。全天~145g蛋白(1.53g/kg)、~2,680kcal（因6个土鸡蛋糕致休息日微盈余~300kcal，整体无碍本周净减脂大局）。 学业方面累计专注240分钟（4.0小时）：科研推进120m + 整理日常学习任务60m + 修改PPT 60m。",
       "achievements": [
+        "任务四 (科研推进): 14:30-16:30 深度推进科研工作与文献研读 (120m)",
+        "日常研习 (任务整理): 16:30-17:30 系统整理日常学习任务 (60m)",
+        "日常研习 (PPT修改): 19:00-20:00 精修完善汇报PPT (60m)",
         "本周收获卧推95kg PR与深蹲120×5双重突破"
       ]
     }
@@ -7057,13 +7144,13 @@
         "hipSpineNotes": "良好"
       },
       "nutrition": {
-        "periWorkoutSupplements": "11:00(图十): 红烧牛肉杂酱豌豆拌面 + 4蛋白1蛋黄 (+每日1瓶250ml低脂高钙奶)",
-        "proteinGPerKg": 0.62,
+        "periWorkoutSupplements": "11:00(图十): 红烧牛肉杂酱豌豆拌面+4蛋白1蛋黄 | 午后(图二): 6个土鸡蛋糕+加浓美式 | 晚(图一): 食堂清蒸鱼西兰花番茄蛋青椒肉丝四格盘+米饭 (+每日250ml低脂高钙奶) + 20:46 1粒SR鱼油(15kcal) + 5g肌酸",
+        "proteinGPerKg": 1.53,
         "carbEnergyFeel": "optimal",
         "urineColorLevel": 2,
         "waterIntakeMl": 1500,
-        "supplementsDetail": "今日13:19前尚未提及鱼油肌酸，记得随餐补1粒SR鱼油+5g肌酸；计入每日250ml低脂高钙奶",
-        "mealsDetail": "11:00(图十+4蛋白1蛋黄)：红烧牛肉杂酱豌豆拌面(~34g蛋白,~78g碳水,~28g脂肪,~700kcal) + 4蛋白1蛋黄(~17g蛋白,~5g脂肪,~120kcal)；若计入每日1瓶牛奶(+7.5g蛋白,+13g碳水,+113kcal)，截至13:19暂计~58.5g蛋白(0.62g/kg)、~91g碳水、~36g脂肪、~933kcal（今晚务必吃一顿高蛋白瘦肉晚餐+蔬菜！）。"
+        "supplementsDetail": "已补充：1粒SR三倍浓缩鱼油(1,000mg EPA+DHA, 15kcal) + 5g一水肌酸 + 250ml低脂高钙奶 + 1杯加浓美式",
+        "mealsDetail": "11:00(图十+4蛋白1蛋黄)：红烧牛肉杂酱豌豆拌面+4蛋白1蛋黄（~51g蛋白, ~78g碳水, ~33g脂肪, ~820kcal）；午后(图二)：6个土鸡蛋糕(~210g, ~14g蛋白, ~105g碳水, ~30g脂肪, ~745kcal) + 加浓美式(~20kcal)；晚(图一优质食堂盘)：清蒸鱼(~26g蛋白)+西兰花+2小虎皮蛋+番茄炒蛋+青椒肉丝+1碗米饭+2碗清汤（~72g蛋白, ~85g碳水, ~39g脂肪, ~980kcal）；计入每日250ml低脂高钙奶(~113kcal)。今日全天汇总：~145g蛋白(1.53g/kg)、~281g碳水、~105g脂肪、总热量~2,695kcal(含1粒SR鱼油15kcal)，对比休息日TDEE(~2,300-2,400kcal)小幅盈余约+280-380kcal（全因6个土鸡蛋糕占去~745kcal）。"
       },
       "recovery": {
         "bedTime": "23:30",
@@ -7077,16 +7164,16 @@
       },
       "diagnosis": {
         "generatedAt": "2026-12-13T05:20:33.785Z",
-        "overallScore": 88,
-        "statusTag": "周日午后进行中 · 晚餐需补80-100g高纯度蛋白",
+        "overallScore": 84,
+        "statusTag": "周日休息日 · 晚餐优质但6个鸡蛋糕致热量微超",
         "cnsAcwrEvaluation": "• 本周已完成卧推95kg PR+深蹲120×5+3.5h投篮，今日休息极佳。",
         "kineticChainTransfer": "• 蓄力下周。",
         "prehabProtocol": "• 拉伸放松。",
-        "biochemNutritionPrescription": "截至13:19仅摄入~58.5g蛋白/~933kcal，今晚17:00-18:00建议安排一顿80-100g高蛋白低脂正餐（如全去皮双鸡腿双鸭腿+卤鸡排 或 食堂巴沙鱼蒸鸡四格盘 + 1粒SR鱼油 + 5g肌酸），把全天拉到150-160g蛋白与~1,850kcal黄金休息日线！",
+        "biochemNutritionPrescription": "晚餐图一（清蒸鱼+西兰花+青椒肉丝+番茄蛋）非常干净；但下午那盒6个土鸡蛋糕（约210g）一口气吃掉了~745kcal（~105g精制碳水+~30g油），使今日休息日总热量来到~2,680kcal（微盈余+280-380kcal），蛋白~145g(1.53g/kg)。好在本周前6天积累了超过4,500kcal大缺口，完全不会长胖！下次想吃鸡蛋糕最多吃1-2块解馋即可。",
         "nextDayPrescription": "1. 今晚补足纯瘦肉蛋白+绿叶菜+鱼油肌酸。"
       },
       "createdAt": "2026-12-13T05:20:33.785Z",
-      "updatedAt": "2026-12-13T05:20:33.785Z"
+      "updatedAt": "2026-12-13T12:47:09.679Z"
     }
   },
   "deletedLogIds": [
