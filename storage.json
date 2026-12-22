@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportTime": "2026-12-20T05:03:17.962Z",
+  "exportTime": "2026-12-22T06:59:28.176Z",
   "categories": [
     {
       "id": "cat-ielts-research",
@@ -64,6 +64,45 @@
     }
   ],
   "tasks": [
+    {
+      "id": "task-hw-work-20261221",
+      "categoryId": "cat-homework-custom",
+      "title": "日常研习: 下午日常学习与工作事务安排 (120分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 120,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 4,
+      "notes": "15:00-17:00 下午连续专注2小时（120分钟，日标达成率 200%）：系统推进日常学习任务整理与近期工作事务统筹安排。",
+      "createdAt": "2026-12-21T15:00:00.000+08:00",
+      "completedAt": "2026-12-21T17:00:00.000+08:00"
+    },
+    {
+      "id": "task-fit-20261221-soccer",
+      "categoryId": "cat-fitness-workout",
+      "title": "周一早间足球课: 低强度有氧跑 (40分钟)",
+      "completed": true,
+      "targetMinutes": 40,
+      "actualMinutes": 40,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "早上足球课进行40分钟低强度有氧跑；其余时间安排休息调整，准备周二按赛前减量计划推进。",
+      "createdAt": "2026-12-21T10:00:00.000+08:00",
+      "completedAt": "2026-12-21T10:40:00.000+08:00"
+    },
+    {
+      "id": "task-rec-20261220-massage",
+      "categoryId": "cat-fitness-workout",
+      "title": "晚间全身推拿按摩主动恢复 (60分钟)",
+      "completed": true,
+      "targetMinutes": 60,
+      "actualMinutes": 60,
+      "estimatedPomodoros": 2,
+      "completedPomodoros": 2,
+      "notes": "21:00-22:00 休息日进行60分钟全身推拿按摩，加速排酸并放松周五重蹲与周六双PR后的深层肌筋膜。",
+      "createdAt": "2026-12-20T21:00:00.000+08:00",
+      "completedAt": "2026-12-20T22:00:00.000+08:00"
+    },
     {
       "id": "task-hw-daily-study-20261219",
       "categoryId": "cat-homework-custom",
@@ -2050,6 +2089,51 @@
     }
   ],
   "timeLogs": [
+    {
+      "id": "log-20261221-hw-work",
+      "taskId": "task-hw-work-20261221",
+      "taskTitle": "日常研习: 下午日常学习与工作安排 (120分钟)",
+      "categoryId": "cat-homework-custom",
+      "categoryName": "日常作业与自主研习",
+      "categoryColor": "#06b6d4",
+      "categoryIcon": "BookMarked",
+      "startTime": "2026-12-21T15:00:00.000+08:00",
+      "endTime": "2026-12-21T17:00:00.000+08:00",
+      "durationMinutes": 120,
+      "mode": "pomodoro",
+      "isExtra": false,
+      "notes": "15:00-17:00 下午专注2小时（日标达成率 200%）：集中完成日常学习整理与工作安排推进。"
+    },
+    {
+      "id": "log-20261221-soccer",
+      "taskId": "task-fit-20261221-soccer",
+      "taskTitle": "周一足球课: 低强度有氧跑 (40m)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-21T10:00:00.000+08:00",
+      "endTime": "2026-12-21T10:40:00.000+08:00",
+      "durationMinutes": 40,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "早上足球课40分钟低强度有氧跑（估算消耗~280-340kcal），作为赛前一周(-6天)轻度恢复过渡。"
+    },
+    {
+      "id": "log-20261220-massage",
+      "taskId": "task-rec-20261220-massage",
+      "taskTitle": "全身推拿按摩主动恢复 (60m)",
+      "categoryId": "cat-fitness-workout",
+      "categoryName": "周末专项: 健身房高强度锻炼",
+      "categoryColor": "#10b981",
+      "categoryIcon": "Dumbbell",
+      "startTime": "2026-12-20T21:00:00.000+08:00",
+      "endTime": "2026-12-20T22:00:00.000+08:00",
+      "durationMinutes": 60,
+      "mode": "extra",
+      "isExtra": true,
+      "notes": "21:00-22:00 全身推拿按摩60分钟，放松肩背、腰臀与股四头肌筋膜。"
+    },
     {
       "id": "log-20261219-hw-daily-study",
       "taskId": "task-hw-daily-study-20261219",
@@ -5192,11 +5276,32 @@
       "date": "2026-12-19",
       "score": 5,
       "mood": "🏆🔥 卧推80×5+实力推45×6双PR · 96分闭环",
-      "summary": "周六上肢双PR：卧推80kg×5、实力推45kg×6+俯身划船5×20×8+平板死虫各6组(135m)+15m投篮。全天ON乳清+500ml奶+去蘸烤鸡生菜，~158.5g蛋白(1.67g/kg)、~2,160kcal，稳斩~860kcal缺口！ 学业方面下午投入90分钟整理日常学习（达成日标150%）。",
+      "summary": "周六上肢双PR：卧推80kg×5、实力推45kg×6+俯身划船5×20×8+平板死虫各6组(135m)+15m投篮。全天ON乳清+500ml奶+去蘸烤鸡生菜+小番茄1盒，~161.5g蛋白(1.70g/kg)、~2,235kcal，稳斩~715-865kcal缺口！",
       "achievements": [
         "日常研习 (整理日常学习): 15:00-16:30 下午专注整理日常学习与笔记归档 (90m，日标达成率 150%)",
         "卧推80kg×5与实力推45kg×6双双突破新PR",
         "ON乳清+去蘸烤鸡生菜实现~860kcal干净减脂"
+      ]
+    },
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "score": 5,
+      "mood": "💆‍♂️ 休息日全身推拿60m · ON乳清稳住149g蛋白",
+      "summary": "周日休息日：21:00完成60分钟全身推拿按摩深度恢复。按鸡/鱼带骨率10%校准后，午(~62g蛋白/~956kcal)、晚(~66g蛋白/~1,076kcal)两顿食堂盘加晚间250ml奶冲30g ON乳清(+31.5g蛋白)，全天精确为~159.5g蛋白(1.68g/kg)、~2,265kcal。",
+      "achievements": [
+        "21:00-22:00 完成60分钟全身推拿按摩主动恢复",
+        "补剂全勤：1粒SR鱼油+5g肌酸"
+      ]
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "score": 5,
+      "mood": "⚽📚 赛前休整 × 120m日常学习工作安排 · 163g蛋白闭环",
+      "summary": "周一早间足球课40m低强度有氧跑，其余时间休息调整上周末疲劳。全天按带骨率10%核算：11:40食堂四格餐(~75g蛋白/~1,035kcal)+1粒SR鱼油+5g肌酸，17:00烧鸡烧鸭半格饭白菜(~49g蛋白/~710kcal)，21:00 500ml伊利低脂高钙奶冲30g ON乳清(~39g蛋白/~336kcal)。全天~163g蛋白(1.72g/kg)、~2,080kcal，稳斩~520-620kcal缺口！ 下午15:00-17:00专注投入120分钟完成日常学习与工作安排（达成日标200%）。",
+      "achievements": [
+        "日常研习 (学习与工作安排): 15:00-17:00 下午专注推进日常学习与工作安排 (120m，日标达成率 200%)",
+        "早间足球课40分钟低强度有氧跑",
+        "全天~163g蛋白(1.72g/kg)且补足625mg钙+11µg VD3"
       ]
     }
   },
@@ -8015,17 +8120,17 @@
         "sleepNotes": "双PR日蛋白热量完美收官，睡足8小时"
       },
       "diagnosis": {
-        "generatedAt": "2026-12-19T14:35:17.325Z",
+        "generatedAt": "2026-12-20T05:03:47.604Z",
         "overallScore": 96,
         "statusTag": "80×5卧推+45×6实力推双PR · ON乳清500ml奶+去蘸烤鸡96分",
         "cnsAcwrEvaluation": "• 惊人上肢进步：卧推达成【80kg×5】且后段3组80×3；杠铃实力推更是直接突破【45kg×6】大关！",
         "kineticChainTransfer": "• 45kg实力推将显著提升抗对抗高位出手稳定性。",
         "prehabProtocol": "• 拉伸胸大肌与三角肌前束。",
-        "biochemNutritionPrescription": "今天完美结合了ON乳清+500ml奶(39g蛋白)和晚间去一半蘸料的烤鸡+生菜(~430kcal / ~62g蛋白)，全天~158.5g蛋白(1.67g/kg)、仅~78g脂肪、~2,160kcal，净缺口达~790-940kcal！今晚22:34无需再加餐，直接喝水睡觉即可。",
+        "biochemNutritionPrescription": "核准补录1盒小番茄(~330g, ~75kcal)后，昨日全天最终汇总为~161.5g蛋白(1.70g/kg)、~216g碳水、~78.5g脂肪、总热量~2,235kcal，稳斩~715-865kcal高质量减脂缺口！小番茄的钾元素与维C刚好帮拌面与烤鸡干碟排钠并辅助双PR日抗炎恢复。",
         "nextDayPrescription": "1. 【明日周日（12-20）】：经过周五130kg蹲腿+周六双PR上肢，明天适合安排中低强度投篮或休息。"
       },
       "createdAt": "2026-12-19T14:35:17.325Z",
-      "updatedAt": "2026-12-19T14:45:32.666Z"
+      "updatedAt": "2026-12-20T05:03:47.604Z"
     },
     "2026-12-20": {
       "id": "ath-2026-12-20",
@@ -8035,58 +8140,119 @@
           "恢复"
         ],
         "durationMinutes": 0,
-        "rpe": 2,
+        "rpe": 1,
         "highIntensityJumps": 0,
-        "decelerations": "周日截至13:01待补充训练或休息记录",
+        "decelerations": "完全休息日 + 21:00 全身推拿按摩60分钟深度恢复",
         "contactIntensity": "low",
-        "notes": "周五重蹲+周六双PR上肢后，周日适宜中低强度投篮或休息恢复"
+        "notes": "周五130×3×3深蹲+周六双PR后及时做60m推拿，恢复意识满分"
       },
       "strength": {
         "phase": "恢复期",
-        "primaryLifts": "待补充",
+        "primaryLifts": "休息日（21:00全身推拿按摩60分钟）",
         "plyometricsVolume": "0",
         "durationMinutes": 0,
-        "notes": ""
+        "notes": "副交感神经充分放松"
       },
       "biomechanics": {
         "ankleFootFeel": "optimal",
         "patellarTendonPain": 1,
         "hipSpineMobility": "optimal",
-        "ankleFootNotes": "待补充",
-        "patellarTendonNotes": "待补充",
-        "hipSpineNotes": "待补充"
+        "ankleFootNotes": "推拿放松后足踝小腿轻松",
+        "patellarTendonNotes": "髌腱充分休整",
+        "hipSpineNotes": "推拿缓解了胸背与腰臀紧绷"
       },
       "nutrition": {
-        "periWorkoutSupplements": "13:01 前吃完1盒小番茄(~380g,~85kcal)",
-        "proteinGPerKg": 0.04,
+        "periWorkoutSupplements": "11:00(图一): 食堂肉鱼西兰花番茄蛋四格餐+米饭+2汤 + 1粒SR鱼油 + 5g肌酸 | 18:00(图二): 食堂全肉鱼蛋豆皮四格餐+米饭+2汤 + 250ml奶冲30g ON乳清蛋白粉",
+        "proteinGPerKg": 1.68,
         "carbEnergyFeel": "optimal",
         "urineColorLevel": 2,
-        "waterIntakeMl": 1200,
-        "supplementsDetail": "待补充今日SR鱼油、5g肌酸、ON乳清及牛奶",
-        "mealsDetail": "截至13:01已记录：1盒小番茄(~380g, ~3.5g蛋白, ~17g碳水, ~0.5g脂肪, ~85kcal，高钾高维C排钠护肌腱)。今日其余正餐待晚间汇总更新。"
+        "waterIntakeMl": 2800,
+        "supplementsDetail": "1粒SR鱼油(15kcal) + 5g肌酸 + 250ml低脂高钙奶冲30g ON乳清蛋白粉(31.5g蛋白, 233kcal)",
+        "mealsDetail": "11:00(图一 按带骨率10%口径校准+1粒SR鱼油+5g肌酸)：~62g蛋白, ~82g碳水, ~41g脂肪, ~956kcal；18:00(图二 按带骨率10%口径校准)：~66g蛋白, ~90g碳水, ~47g脂肪, ~1,076kcal；晚间250ml低脂高钙奶+30g ON乳清蛋白粉：31.5g蛋白, 16g碳水, 4.25g脂肪, ~233kcal。昨日全天校准总计：~159.5g蛋白(1.68g/kg)、~188g碳水、~92g脂肪、总热量~2,265kcal，对比休息日TDEE(~2,300-2,400kcal)处于~35-135kcal温和净缺口！"
       },
       "recovery": {
         "bedTime": "23:30",
-        "wakeTime": "08:30",
-        "sleepDurationHours": 8,
+        "wakeTime": "08:00",
+        "sleepDurationHours": 8.5,
         "deepSleepPerception": "good",
-        "restingHeartRate": 58,
-        "morningReadinessScore": 8,
+        "restingHeartRate": 56,
+        "morningReadinessScore": 9,
         "cnsExcitement": "normal",
-        "sleepNotes": ""
+        "sleepNotes": "推拿后深睡质量预期极佳"
       },
       "diagnosis": {
-        "generatedAt": "2026-12-20T05:02:22.414Z",
-        "overallScore": 88,
-        "statusTag": "周日进行中 · 已补钾维C小番茄，待正餐与蛋白汇总",
-        "cnsAcwrEvaluation": "• 周五下肢重蹲(3,110kg)+周六上肢双PR(卧推80×5/实力推45×6)后，今日宜以恢复或轻度投篮为主。",
-        "kineticChainTransfer": "• 蓄力新一周训练。",
-        "prehabProtocol": "• 保持补水与轻拉伸。",
-        "biochemNutritionPrescription": "截至13:01仅记录1盒小番茄(~85kcal)，高钾高维C非常利于排掉昨晚烤鸡钠分。今日记得补足155-175g完全蛋白、1粒SR鱼油与5g肌酸！",
-        "nextDayPrescription": "1. 晚间汇总正餐与补剂后更新全天总账。"
+        "generatedAt": "2026-12-21T07:11:05.412Z",
+        "overallScore": 92,
+        "statusTag": "60m全身推拿深度恢复 · 149g蛋白温和减脂闭环",
+        "cnsAcwrEvaluation": "• 恢复安排满分：周五重蹲+周六双PR后，周日安排休息+60分钟全身推拿按摩，筋膜松解与副交感恢复极佳。",
+        "kineticChainTransfer": "• 推拿后今早(周一)身体处于高准备度。",
+        "prehabProtocol": "• 推拿后多喝温水促进代谢废物排出。",
+        "biochemNutritionPrescription": "已按你的固定标准【鸡块、鱼块带骨率10%】重新校准：午晚食堂合计约~128g蛋白，加上晚间250ml奶冲30g ON乳清(+31.5g蛋白)后，昨日全天精确锁定为~159.5g蛋白(1.68g/kg) / ~2,265kcal，正好落在休息日维持偏微缺口区间！",
+        "nextDayPrescription": "1. 【今日周一（12-21）】：推拿恢复后状态极好，可正常安排新一周训练。\n2. 【按需喝蛋白粉】：只有正餐蛋白不够150g时才补ON乳清。"
       },
-      "createdAt": "2026-12-20T05:02:22.414Z",
-      "updatedAt": "2026-12-20T05:02:22.414Z"
+      "createdAt": "2026-12-21T01:52:47.488Z",
+      "updatedAt": "2026-12-21T07:11:05.412Z"
+    },
+    "2026-12-21": {
+      "id": "ath-2026-12-21",
+      "date": "2026-12-21",
+      "basketball": {
+        "modules": [
+          "恢复"
+        ],
+        "durationMinutes": 40,
+        "rpe": 4,
+        "highIntensityJumps": 0,
+        "decelerations": "早间足球课40分钟低强度有氧跑，其余时间完全休息",
+        "contactIntensity": "low",
+        "notes": "距12月27日正式比赛(-6天)：主动休息调整上周末疲劳"
+      },
+      "strength": {
+        "phase": "减量期",
+        "primaryLifts": "今日休息（明日周二执行赛前最后一次轻量下肢神经激活）",
+        "plyometricsVolume": "0",
+        "durationMinutes": 0,
+        "notes": "赛前减量周正式启动"
+      },
+      "biomechanics": {
+        "ankleFootFeel": "optimal",
+        "patellarTendonPain": 1,
+        "hipSpineMobility": "optimal",
+        "ankleFootNotes": "推拿+轻有氧后状态轻盈",
+        "patellarTendonNotes": "无痛",
+        "hipSpineNotes": "良好"
+      },
+      "nutrition": {
+        "periWorkoutSupplements": "11:40(图一): 食堂肉鱼西兰花番茄蛋四格餐+米饭+2汤 + 1粒SR鱼油 + 5g肌酸 | 17:00(图二): 烧鸭烧鸡双拼(半格饭+半格白菜) | 21:00(图三): 500ml伊利低脂高钙奶冲30g ON乳清蛋白粉",
+        "proteinGPerKg": 1.72,
+        "carbEnergyFeel": "optimal",
+        "urineColorLevel": 2,
+        "waterIntakeMl": 2600,
+        "supplementsDetail": "1粒SR三倍浓缩鱼油(15kcal) + 5g一水肌酸 + 500ml伊利低脂高钙奶(625mg钙+11µg VD3) + 30g ON金牌乳清蛋白粉(24g蛋白)",
+        "mealsDetail": "11:40(图一 按带骨率10%口径+1粒SR鱼油+5g肌酸)：食堂四格餐(鸡肉/肉条/青椒肉/西兰花/鱼肉/肉糕/番茄蛋+米饭270g+2海带蛋汤) => ~75g蛋白, ~87g碳水, ~43g脂肪, ~1,035kcal；17:00(图二 按带骨率10%口径)：烧鸡+烧鸭双拼(半格米饭~160g+半格白菜酸椒) => ~49g蛋白, ~50g碳水, ~35g脂肪, ~710kcal；21:00(图三 伊利低脂高钙奶500ml冲30g ON乳清)：39g蛋白, 27g碳水, 7.5g脂肪, ~336kcal（含625mg钙+11µg VD3）。昨日全天汇总：~163g蛋白(1.72g/kg)、~164g碳水、~86g脂肪、总热量~2,080kcal，对比含40m足球有氧跑TDEE(~2,600-2,700kcal)稳斩~520-620kcal干净减脂缺口！"
+      },
+      "recovery": {
+        "bedTime": "23:00",
+        "wakeTime": "07:30",
+        "sleepDurationHours": 8.5,
+        "deepSleepPerception": "good",
+        "restingHeartRate": 56,
+        "morningReadinessScore": 9,
+        "cnsExcitement": "normal",
+        "sleepNotes": "昨晚推拿+今日休息，明早Readiness预期满格"
+      },
+      "diagnosis": {
+        "generatedAt": "2026-12-22T06:58:59.309Z",
+        "overallScore": 94,
+        "statusTag": "赛前-6天 · 163g蛋白×570kcal精准减脂蓄力",
+        "cnsAcwrEvaluation": "• 极其成熟的决策：昨晚60m推拿+今早40m轻有氧跑后主动停训休息，彻底清空上周末双PR的残留疲劳。",
+        "kineticChainTransfer": "• 为明天周二(-5天)高质量减量下肢刺激蓄满CNS电量。",
+        "prehabProtocol": "• 晚间轻拉伸小腿+充足补水。",
+        "biochemNutritionPrescription": "昨日饮食精准达标：晚间这杯【500ml伊利低脂高钙奶+30g ON乳清】直接把全天蛋白推上~163g(1.72g/kg)并补满625mg钙与11µg VD3，全天~2,080kcal稳守~520-620kcal赛前温和缺口！唯一小优化：图二晚间烧鸭皮和烧鸡皮偏油，今天（周二-5天）准备篮球对抗+力量，记得多加点干净碳水（米饭/香蕉）！",
+        "nextDayPrescription": "1. 【明日周二(-5天)】：执行赛前最后一次减量下肢刺激（西班牙蹲3×30s + 深蹲120×3×2或130×2×2 + 3×4极限高跳 + 保加利亚蹲3×5 + 夹腿2×8 + 平板3×60s，60-70分钟内收工）。"
+      },
+      "createdAt": "2026-12-21T07:24:27.630Z",
+      "updatedAt": "2026-12-22T06:58:59.309Z"
     }
   },
   "deletedLogIds": [
